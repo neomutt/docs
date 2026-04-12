@@ -114,6 +114,9 @@ maxdepth: 1
 ---
 
 header-display
+simple-navigation
+simple-search
+simple-config
 text-wrapping
 threads
 threading-scoring-workflows
