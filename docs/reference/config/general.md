@@ -1626,26 +1626,6 @@ When _set_, NeoMutt will weed headers when displaying, forwarding, or replying t
 
 --------------------------------------------------------------------------------
 
-(cfg-wrap)=
-## `$wrap`
-
-:Description: Width to wrap text in the pager
-:Type: [Number](type-number)
-:Default:
-    ```neomuttrc
-    set wrap = 0
-    ```
-
-When set to a positive value, NeoMutt will wrap text at [`$wrap`](cfg-wrap) characters.
-When set to a negative value, NeoMutt will wrap text so that there are [`$wrap`](cfg-wrap) characters of empty space on the right side of the terminal.
-Setting it to zero makes NeoMutt wrap at the terminal width.
-
-:::{seealso}
-{ref}`how-text-wrapping`, [`$reflow_wrap`](cfg-reflow-wrap)
-:::
-
---------------------------------------------------------------------------------
-
 (cfg-wrap-search)=
 ## `$wrap_search`
 

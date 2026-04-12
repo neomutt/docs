@@ -52,6 +52,7 @@ These pages explain how these settings work and how to apply them.
 [Progress](ref-cfg-progress)
 [Send](ref-cfg-send)
 [Sidebar](ref-cfg-sidebar)
+[Simple](ref-cfg-simple)
 
 ---
 
@@ -759,5 +760,6 @@ pop.md
 progress.md
 send.md
 sidebar.md
+simple.md
 ```
 
