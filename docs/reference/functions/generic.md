@@ -14,58 +14,146 @@ movement) available in all menus except for **pager** and **editor**. Changing
 settings for this menu will affect the default bindings for all menus (except as
 noted).
 
+## Dialog
+
+| Function | Default Keys | Description           |
+|----------|--------------|-----------------------|
+| `<exit>` |              | Exit a menu           |
+| `<quit>` | {kbd}`q`     | Save changes and quit |
+
+## Entry
+
+| Function        | Default Keys | Description                                |
+|-----------------|--------------|--------------------------------------------|
+| `<pipe-entry>`  |              | Pipe the selected entry to a shell command |
+| `<print-entry>` |              | Print the selected entry                   |
+
 ## Global
 
 | Function              | Default Keys  | Description                                    |
 |-----------------------|---------------|------------------------------------------------|
 | `<check-stats>`       |               | Calculate message statistics for all mailboxes |
-| `<enter-command>`     | {kbd}`:`      | Enter a neomuttrc command                      |
-| `<exit>`              |               | Exit this menu                                 |
-| `<help>`              | {kbd}`?`      | Show the help screen                           |
+| `<display-help>`      | {kbd}`?`      | Display the help screen                        |
+| `<display-log>`       |               | Display log and debug messages                 |
+| `<forget-passphrase>` |               | Wipe passphrases from memory                   |
 | `<redraw-screen>`     | {kbd}`Ctrl-L` | Clear and redraw the screen                    |
-| `<shell-escape>`      | {kbd}`!`      | Invoke a command in a subshell                 |
-| `<show-log-messages>` |               | Show log (and debug) messages                  |
+| `<run-command>`       | {kbd}`:`      | Execute a NeoMutt command                      |
+| `<run-shell-command>` | {kbd}`!`      | Execute an external command in a subshell      |
 | `<show-version>`      | {kbd}`V`      | Show the NeoMutt version number and date       |
-| `<what-key>`          |               | Display the keycode for a key press            |
+| `<view-keycodes>`     |               | Show the keycodes for key presses              |
 
-## Menu Movement
+## Scrolling
 
-| Function           | Default Keys                                          | Description                    |
-|--------------------|-------------------------------------------------------|--------------------------------|
-| `<bottom-page>`    | {kbd}`L`                                              | Move to the bottom of the page |
-| `<current-bottom>` |                                                       | Move entry to bottom of screen |
-| `<current-middle>` |                                                       | Move entry to middle of screen |
-| `<current-top>`    |                                                       | Move entry to top of screen    |
-| `<first-entry>`    | {kbd}`<Home>`, {kbd}`=`                               | Move to the first entry        |
-| `<half-down>`      | {kbd}`]`                                              | Scroll down 1/2 page           |
-| `<half-up>`        | {kbd}`[`                                              | Scroll up 1/2 page             |
-| `<jump>`           | {kbd}`1` ... {kbd}`9`                                 | Jump to an index number        |
-| `<last-entry>`     | {kbd}`<End>`, {kbd}`*`                                | Move to the last entry         |
-| `<middle-page>`    | {kbd}`M`                                              | Move to the middle of the page |
-| `<next-entry>`     | {kbd}`<Down>`, {kbd}`j`                               | Move to the next entry         |
-| `<next-line>`      | {kbd}`>`                                              | Scroll down one line           |
-| `<next-page>`      | {kbd}`<PageDown>`, {kbd}`<Right>`, {kbd}`z`           | Move to the next page          |
-| `<previous-entry>` | {kbd}`<Up>`, {kbd}`k`                                 | Move to the previous entry     |
-| `<previous-line>`  | {kbd}`<`                                              | Scroll up one line             |
-| `<previous-page>`  | {kbd}`<PageUp>`, {kbd}`<Left>`, {kbd}`Z`              | Move to the previous page      |
-| `<select-entry>`   | {kbd}`<Enter>`, {kbd}`<Return>`, {kbd}`<KeypadEnter>` | Select the current entry       |
-| `<top-page>`       | {kbd}`H`                                              | Move to the top of the page    |
+| Function                       | Default Keys                                | Description                                    |
+|--------------------------------|---------------------------------------------|------------------------------------------------|
+| `<scroll-end>`                 |                                             | Scroll to the bottom                           |
+| `<scroll-half-down>`           | {kbd}`]`                                    | Scroll down half a page                        |
+| `<scroll-half-up>`             | {kbd}`[`                                    | Scroll up half a page                          |
+| `<scroll-home>`                |                                             | Scroll to the top                              |
+| `<scroll-line-down>`           | {kbd}`>`                                    | Scroll down one line                           |
+| `<scroll-line-up>`             | {kbd}`<`                                    | Scroll up one line                             |
+| `<scroll-page-down>`           | {kbd}`<PageDown>`, {kbd}`<Right>`, {kbd}`z` | Scroll down one page                           |
+| `<scroll-page-up>`             | {kbd}`<Left>`, {kbd}`<PageUp>`, {kbd}`Z`    | Scroll up one page                             |
+| `<scroll-selection-to-bottom>` |                                             | Scroll the selection to the bottom of the page |
+| `<scroll-selection-to-middle>` |                                             | Scroll the selection to the middle of the page |
+| `<scroll-selection-to-top>`    |                                             | Scroll the selection to the top of the page    |
 
 ## Searching
 
 | Function            | Default Keys | Description                                 |
 |---------------------|--------------|---------------------------------------------|
-| `<search>`          | {kbd}`/`     | Search for a regular expression             |
+| `<search-backward>` | {kbd}`Alt-/` | Search backward for a regular expression    |
+| `<search-forward>`  | {kbd}`/`     | Search forward for a regular expression     |
 | `<search-next>`     | {kbd}`n`     | Search for next match                       |
-| `<search-opposite>` |              | Search for next match in opposite direction |
-| `<search-reverse>`  | {kbd}`Alt-/` | Search backwards for a regular expression   |
+| `<search-previous>` |              | Search for next match in opposite direction |
+
+## Selection
+
+| Function                   | Default Keys                                          | Description                                |
+|----------------------------|-------------------------------------------------------|--------------------------------------------|
+| `<activate-entry>`         | {kbd}`<Enter>`, {kbd}`<Return>`,{kbd}`<KeypadEnter>`  | Activate the selected entry                |
+| `<select-entry-by-number>` |                                                       | Select an entry by its index number        |
+| `<select-first-entry>`     | {kbd}`<Home>`, {kbd}`=`                               | Select the first entry                     |
+| `<select-last-entry>`      | {kbd}`<End>`, {kbd}`*`                                | Select the last entry                      |
+| `<select-next-entry>`      | {kbd}`<Down>`, {kbd}`j`                               | Select the next entry                      |
+| `<select-page-bottom>`     | {kbd}`L`                                              | Select the entry at the bottom of the page |
+| `<select-page-middle>`     | {kbd}`M`                                              | Select the entry in the middle of the page |
+| `<select-page-top>`        | {kbd}`H`                                              | Select the entry at the top of the page    |
+| `<select-previous-entry>`  | {kbd}`<Up>`, {kbd}`k`                                 | Select the previous entry                  |
 
 ## Tagging
 
-| Function            | Default Keys | Description                                 |
-|---------------------|--------------|---------------------------------------------|
-| `<end-cond>`        |              | End of conditional execution (noop)         |
-| `<tag-entry>`       | {kbd}`t`     | Tag the current entry                       |
-| `<tag-prefix>`      | {kbd}`;`     | Apply next function to tagged messages      |
-| `<tag-prefix-cond>` |              | Apply next function ONLY to tagged messages |
+| Function                  | Default Keys | Description                                                                                           |
+|---------------------------|--------------|-------------------------------------------------------------------------------------------------------|
+| `<apply-to-tagged>`       | {kbd}`;`     | Apply the next function to the tagged entries                                                         |
+| `<apply-to-tagged-begin>` |              | Apply the next function to the tagged entries or skip to `<apply-to-tagged-end>` if nothing is tagged |
+| `<apply-to-tagged-end>`   |              | End marker for `<apply-to-tagged-begin>`                                                              |
+| `<tag-pattern>`           |              | Tag entries matching a pattern                                                                        |
+| `<toggle-tag>`            | {kbd}`t`     | Tag/untag the selected entry                                                                          |
+| `<untag-pattern>`         |              | Untag entries matching a pattern                                                                      |
+
+## Tree
+
+| Function                     | Default Keys | Description                         |
+|------------------------------|--------------|-------------------------------------|
+| `<fold-all-trees>`           |              | Collapse all trees                  |
+| `<fold-tree>`                |              | Collapse the current tree           |
+| `<select-next-subtree>`      |              | Select the next subtree             |
+| `<select-next-tree>`         |              | Select the next tree                |
+| `<select-previous-subtree>`  |              | Select the previous subtree         |
+| `<select-previous-tree>`     |              | Select the previous tree            |
+| `<select-tree-parent-entry>` |              | Select the parent entry in the tree |
+| `<select-tree-root-entry>`   |              | Select the root entry of the tree   |
+| `<toggle-all-trees>`         |              | Collapse/expand all trees           |
+| `<toggle-tag-subtree>`       |              | Tag/untag the current subtree       |
+| `<toggle-tag-tree>`          |              | Tag/untag the current tree          |
+| `<toggle-tree>`              |              | Collapse/expand the current tree    |
+| `<unfold-all-trees>`         |              | Expand all trees                    |
+| `<unfold-tree>`              |              | Expand the current tree             |
+
+## View
+
+| Function                 | Default Keys | Description                             |
+|--------------------------|--------------|-----------------------------------------|
+| `<limit-entries>`        |              | Show only entries matching a pattern    |
+| `<show-limit>`           |              | Show the currently active limit pattern |
+| `<sort-entries>`         |              | Sort entries                            |
+| `<sort-entries-reverse>` |              | Sort entries in reverse order           |
+
+## Deprecated Names
+
+| Old Name              | Use this instead                                               |
+|-----------------------|----------------------------------------------------------------|
+| `<bottom-page>`       | {bdg-warning-line}`Renamed to:` `<select-page-bottom>`         |
+| `<current-bottom>`    | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-bottom>` |
+| `<current-middle>`    | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-middle>` |
+| `<current-top>`       | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-top>`    |
+| `<end-cond>`          | {bdg-warning-line}`Renamed to:` `<apply-to-tagged-end>`        |
+| `<enter-command>`     | {bdg-warning-line}`Renamed to:` `<run-command>`                |
+| `<error-history>`     | {bdg-warning-line}`Renamed to:` `<display-log>`                |
+| `<first-entry>`       | {bdg-warning-line}`Renamed to:` `<select-first-entry>`         |
+| `<half-down>`         | {bdg-warning-line}`Renamed to:` `<scroll-half-down>`           |
+| `<half-up>`           | {bdg-warning-line}`Renamed to:` `<scroll-half-up>`             |
+| `<help>`              | {bdg-warning-line}`Renamed to:` `<display-help>`               |
+| `<jump>`              | {bdg-warning-line}`Renamed to:` `<select-entry-by-number>`     |
+| `<last-entry>`        | {bdg-warning-line}`Renamed to:` `<select-last-entry>`          |
+| `<middle-page>`       | {bdg-warning-line}`Renamed to:` `<select-page-middle>`         |
+| `<next-entry>`        | {bdg-warning-line}`Renamed to:` `<select-next-entry>`          |
+| `<next-line>`         | {bdg-warning-line}`Renamed to:` `<scroll-line-down>`           |
+| `<next-page>`         | {bdg-warning-line}`Renamed to:` `<scroll-page-down>`           |
+| `<previous-entry>`    | {bdg-warning-line}`Renamed to:` `<select-previous-entry>`      |
+| `<previous-line>`     | {bdg-warning-line}`Renamed to:` `<scroll-line-up>`             |
+| `<previous-page>`     | {bdg-warning-line}`Renamed to:` `<scroll-page-up>`             |
+| `<refresh>`           | {bdg-warning-line}`Renamed to:` `<redraw-screen>`              |
+| `<search>`            | {bdg-warning-line}`Renamed to:` `<search-forward>`             |
+| `<search-opposite>`   | {bdg-warning-line}`Renamed to:` `<search-previous>`            |
+| `<search-reverse>`    | {bdg-warning-line}`Renamed to:` `<search-backward>`            |
+| `<select-entry>`      | {bdg-warning-line}`Renamed to:` `<activate-entry>`             |
+| `<shell-escape>`      | {bdg-warning-line}`Renamed to:` `<run-shell-command>`          |
+| `<show-log-messages>` | {bdg-warning-line}`Renamed to:` `<display-log>`                |
+| `<tag-entry>`         | {bdg-warning-line}`Renamed to:` `<toggle-tag>`                 |
+| `<tag-prefix>`        | {bdg-warning-line}`Renamed to:` `<apply-to-tagged>`            |
+| `<tag-prefix-cond>`   | {bdg-warning-line}`Renamed to:` `<apply-to-tagged-begin>`      |
+| `<top-page>`          | {bdg-warning-line}`Renamed to:` `<select-page-top>`            |
+| `<what-key>`          | {bdg-warning-line}`Renamed to:` `<view-keycodes>`              |
 
