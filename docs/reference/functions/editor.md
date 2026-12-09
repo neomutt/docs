@@ -8,34 +8,49 @@ keywords: neomutt, functions, editor, menu, bindings, keys, text input, command 
 # Editor Functions
 
 The text input line where you type responses to prompts.
-It supports cursor movement, word editing, tab-completion, and command history.
+It supports cursor movement, word editing, tab-completion and command history.
 
-| Function            | Default Keys                        | Description                                         |
-|---------------------|-------------------------------------|-----------------------------------------------------|
-| `<backspace>`       | {kbd}`<Backspace>`, {kbd}`<Delete>` | Delete the char in front of the cursor              |
-| `<backward-char>`   | {kbd}`<Left>`, {kbd}`Ctrl-B`        | Move the cursor one character to the left           |
-| `<backward-word>`   | {kbd}`Alt-b`                        | Move the cursor to the beginning of the word        |
-| `<bol>`             | {kbd}`<Home>`, {kbd}`Ctrl-A`        | Jump to the beginning of the line                   |
-| `<capitalize-word>` | {kbd}`Alt-c`                        | Capitalize the word                                 |
-| `<complete-query>`  | {kbd}`Ctrl-T`                       | Complete address with query                         |
-| `<complete>`        | {kbd}`<Tab>`                        | Complete filename or alias                          |
-| `<delete-char>`     | {kbd}`<Delete>`, {kbd}`Ctrl-D`      | Delete the char under the cursor                    |
-| `<downcase-word>`   | {kbd}`Alt-l`                        | Convert the word to lower case                      |
-| `<eol>`             | {kbd}`<End>`, {kbd}`Ctrl-E`         | Jump to the end of the line                         |
-| `<forward-char>`    | {kbd}`<Right>`, {kbd}`Ctrl-F`       | Move the cursor one character to the right          |
-| `<forward-word>`    | {kbd}`Alt-f`                        | Move the cursor to the end of the word              |
-| `<help>`            | {kbd}`Alt-?`                        | Help screen                                         |
-| `<history-down>`    | {kbd}`<Down>`, {kbd}`Ctrl-N`        | Scroll down through the history list                |
-| `<history-search>`  | {kbd}`Ctrl-R`                       | Search through the history list                     |
-| `<history-up>`      | {kbd}`<Up>`, {kbd}`Ctrl-P`          | Scroll up through the history list                  |
-| `<kill-eol>`        | {kbd}`Ctrl-K`                       | Delete chars from cursor to end of line             |
-| `<kill-eow>`        | {kbd}`Alt-d`                        | Delete chars from the cursor to the end of the word |
-| `<kill-line>`       | {kbd}`Ctrl-U`                       | Delete chars from cursor to beginning of the line   |
-| `<kill-whole-line>` |                                     | Delete all chars on the line                        |
-| `<kill-word>`       | {kbd}`Ctrl-W`                       | Delete the word in front of the cursor              |
-| `<mailbox-cycle>`   | {kbd}`<Space>`                      | Cycle among incoming mailboxes                      |
-| `<quote-char>`      | {kbd}`Ctrl-V`                       | Quote the next typed key                            |
-| `<redraw-screen>`   | {kbd}`Ctrl-L`                       | Clear and redraw the screen                         |
-| `<transpose-chars>` |                                     | Transpose character under cursor with previous      |
-| `<upcase-word>`     | {kbd}`Alt-u`                        | Convert the word to upper case                      |
+| Function                 | Default Keys                      | Description                                            | Readline Compatibility |
+|--------------------------|-----------------------------------|--------------------------------------------------------|------------------------|
+| `<capitalize-word>`      | {kbd}`Alt-c`                      | Capitalize the word in front of the cursor             | `<capitalize-word>`    |
+| `<delete-line>`          |                                   | Delete all chars on the line                           | `<kill-whole-line>`    |
+| `<delete-next-char>`     | {kbd}`<Delete>`, {kbd}`Ctrl-D`    | Delete the char under the cursor                       | `<delete-char>`        |
+| `<delete-prev-char>`     | {kbd}`<Backspace>`, {kbd}`Ctrl-H` | Delete the char in front of the cursor                 | `<backspace>`          |
+| `<delete-prev-word>`     | {kbd}`Ctrl-W`                     | Delete the word in front of the cursor                 | `<kill-word>`          |
+| `<delete-to-line-end>`   | {kbd}`Ctrl-K`                     | Delete chars from the cursor to end of line            | `<kill-eol>`           |
+| `<delete-to-line-start>` | {kbd}`Ctrl-U`                     | Delete chars from the cursor to beginning the line     | `<kill-line>`          |
+| `<delete-to-word-end>`   | {kbd}`Alt-d`                      | Delete chars from the cursor to the end of the word    | `<kill-eow>`           |
+| `<lowercase-word>`       | {kbd}`Alt-l`                      | Convert the word in front of the cursor to lower case  | `<downcase-word>`      |
+| `<move-char-left>`       | {kbd}`<Left>`, {kbd}`Ctrl-B`      | Move the cursor one character to the left              | `<backward-char>`      |
+| `<move-char-right>`      | {kbd}`<Right>`, {kbd}`Ctrl-F`     | Move the cursor one character to the right             | `<forward-char>`       |
+| `<move-line-end>`        | {kbd}`<End>`, {kbd}`Ctrl-E`       | Move the cursor to the end of the line                 | `<eol>`                |
+| `<move-line-start>`      | {kbd}`<Home>`, {kbd}`Ctrl-A`      | Move the cursor to the beginning of the line           | `<bol>`                |
+| `<move-word-left>`       | {kbd}`Alt-b`                      | Move the cursor to the beginning of the word           | `<backward-word>`      |
+| `<move-word-right>`      | {kbd}`Alt-f`                      | Move the cursor to the end of the word                 | `<forward-word>`       |
+| `<quote-next-char>`      | {kbd}`Ctrl-V`                     | Quote the next typed key                               | `<quote-char>`         |
+| `<transpose-chars>`      |                                   | Transpose character under cursor with the previous one | `<transpose-chars>`    |
+| `<uppercase-word>`       | {kbd}`Alt-u`                      | Convert the word in front of the cursor to upper case  | `<upcase-word>`        |
+
+## Misc Functions
+
+| Function                          | Default Keys                 | Description                                            |
+|-----------------------------------|------------------------------|--------------------------------------------------------|
+| `<complete>`                      | {kbd}`<Tab>`                 | Auto-complete (general): aliases, mailboxes, files/dir |
+| `<complete-mailbox>`              | {kbd}`<Space>`               | Auto-complete from mailboxes with new mail             |
+| `<complete-query>`                | {kbd}`Ctrl-T`                | Auto-complete from alias query (external command)      |
+| `<display-help>`                  | {kbd}`Alt-?`                 | Display the help screen                                |
+| `<history-search>`                | {kbd}`Ctrl-R`                | View the history list                                  |
+| `<history-select-next-entry>`     | {kbd}`<Down>`, {kbd}`Ctrl-N` | Select next newer entry in history list                |
+| `<history-select-previous-entry>` | {kbd}`<Up>`, {kbd}`Ctrl-P`   | Select next older entry in history list                |
+| `<redraw-screen>`                 | {kbd}`Ctrl-L`                | Clear and redraw the screen                            |
+
+## Deprecated Names
+
+| Old Name          | Use this instead                                                  |
+|-------------------|-------------------------------------------------------------------|
+| `<buffy-cycle>`   | {bdg-warning-line}`Renamed to:` `<complete-mailbox>`              |
+| `<help>`          | {bdg-warning-line}`Renamed to:` `<display-help>`                  |
+| `<history-down>`  | {bdg-warning-line}`Renamed to:` `<history-select-next-entry>`     |
+| `<history-up>`    | {bdg-warning-line}`Renamed to:` `<history-select-previous-entry>` |
+| `<mailbox-cycle>` | {bdg-warning-line}`Renamed to:` `<complete-mailbox>`              |
 
