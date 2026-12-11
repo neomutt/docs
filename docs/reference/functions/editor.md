@@ -33,24 +33,24 @@ It supports cursor movement, word editing, tab-completion and command history.
 
 ## Misc Functions
 
-| Function                          | Default Keys                 | Description                                            |
-|-----------------------------------|------------------------------|--------------------------------------------------------|
-| `<complete>`                      | {kbd}`<Tab>`                 | Auto-complete (general): aliases, mailboxes, files/dir |
-| `<complete-mailbox>`              | {kbd}`<Space>`               | Auto-complete from mailboxes with new mail             |
-| `<complete-query>`                | {kbd}`Ctrl-T`                | Auto-complete from alias query (external command)      |
-| `<display-help>`                  | {kbd}`Alt-?`                 | Display the help screen                                |
-| `<history-search>`                | {kbd}`Ctrl-R`                | View the history list                                  |
-| `<history-select-next-entry>`     | {kbd}`<Down>`, {kbd}`Ctrl-N` | Select next newer entry in history list                |
-| `<history-select-previous-entry>` | {kbd}`<Up>`, {kbd}`Ctrl-P`   | Select next older entry in history list                |
-| `<redraw-screen>`                 | {kbd}`Ctrl-L`                | Clear and redraw the screen                            |
+| Function                          | Default Keys                      | Description                                            |
+|-----------------------------------|-----------------------------------|--------------------------------------------------------|
+| `<complete>`                      | {kbd}`<Tab>`                      | Auto-complete (general): aliases, mailboxes, files/dir |
+| `<complete-mailbox>`              | {kbd}`<Space>`                    | Auto-complete from mailboxes with new mail             |
+| `<complete-query>`                | {kbd}`Ctrl-T`                     | Auto-complete from alias query (external command)      |
+| `<history-search>`                | {kbd}`Ctrl-R`                     | View the history list                                  |
+| `<history-select-next-entry>`     | {kbd}`<Down>`, {kbd}`Ctrl-N`      | Select next newer entry in history list                |
+| `<history-select-previous-entry>` | {kbd}`<Up>`, {kbd}`Ctrl-P`        | Select next older entry in history list                |
+| `<redraw-screen>`                 | {kbd}`Ctrl-L`                     | Clear and redraw the screen                            |
+| `<display-help>`                  | {kbd}`Alt-?`                      | Display the help screen                                |
 
 ## Deprecated Names
 
-| Old Name          | Use this instead                                                  |
-|-------------------|-------------------------------------------------------------------|
-| `<buffy-cycle>`   | {bdg-warning-line}`Renamed to:` `<complete-mailbox>`              |
-| `<help>`          | {bdg-warning-line}`Renamed to:` `<display-help>`                  |
-| `<history-down>`  | {bdg-warning-line}`Renamed to:` `<history-select-next-entry>`     |
-| `<history-up>`    | {bdg-warning-line}`Renamed to:` `<history-select-previous-entry>` |
-| `<mailbox-cycle>` | {bdg-warning-line}`Renamed to:` `<complete-mailbox>`              |
+| Old Name          | Use this instead                                                 |
+|-------------------|------------------------------------------------------------------|
+| `<buffy-cycle>`   | {bdg-warning-line}`Renamed to:` <complete-mailbox>`              |
+| `<help>`          | {bdg-warning-line}`Renamed to:` <display-help>`                  |
+| `<history-down>`  | {bdg-warning-line}`Renamed to:` <history-select-next-entry>`     |
+| `<history-up>`    | {bdg-warning-line}`Renamed to:` <history-select-previous-entry>` |
+| `<mailbox-cycle>` | {bdg-warning-line}`Renamed to:` <complete-mailbox>`              |
 

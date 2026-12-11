@@ -10,15 +10,28 @@ keywords: neomutt, functions, alias, menu, bindings, keys, address book, contact
 Browse and select from your saved email address aliases.
 You can sort, search, delete, and compose messages to your contacts.
 
-| Function               | Default Keys   | Description                                  | Inherited From                      |
-|------------------------|----------------|----------------------------------------------|-------------------------------------|
-| `<delete-entry>`       | {kbd}`d`       | Delete the current entry                     |                                     |
-| `<exit>`               | {kbd}`q`       | Exit this menu                               |                                     |
-| `<limit>`              | {kbd}`l`       | Show only messages matching a pattern        |                                     |
-| `<mail>`               | {kbd}`m`       | Compose a new mail message                   |                                     |
-| `<sort-alias>`         | {kbd}`o`       | Sort messages                                |                                     |
-| `<sort-alias-reverse>` | {kbd}`O`       | Sort messages in reverse order               |                                     |
-| `<tag-entry>`          | {kbd}`<Space>` | Tag the current entry                        | [{bdg-info}`generic`](menu-generic) |
-| `<tag-pattern>`        | {kbd}`T`       | Tag non-hidden messages matching a pattern   |                                     |
-| `<undelete-entry>`     | {kbd}`u`       | Undelete the current entry                   |                                     |
-| `<untag-pattern>`      | {kbd}`Ctrl-T`  | Untag non-hidden messages matching a pattern |                                     |
+OpAlias OpGeneric
+
+| Function                 | Default Keys   | Description                                             | Inherited From                      |
+|--------------------------|----------------|---------------------------------------------------------|-------------------------------------|
+| `<compose-message>`      | {kbd}`m`       | Compose a new mail message to the selected alias        |                                     |
+| `<delete-alias>`         | {kbd}`d`       | Mark the selected alias for deletion (executed on exit) |                                     |
+| `<undelete-alias>`       | {kbd}`u`       | Unmark the selected alias for deletion                  |                                     |
+| `<tag-pattern>`          | {kbd}`T`       | Tag entries matching a pattern                          | [{bdg-info}`generic`](menu-generic) |
+| `<toggle-tag>`           | {kbd}`<Space>` | Tag/untag the selected entry                            | [{bdg-info}`generic`](menu-generic) |
+| `<untag-pattern>`        | {kbd}`Ctrl-T`  | Untag entries matching a pattern                        | [{bdg-info}`generic`](menu-generic) |
+| `<limit-entries>`        | {kbd}`l`       | Show only entries matching a pattern                    | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries>`         | {kbd}`o`       | Sort entries                                            | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries-reverse>` | {kbd}`O`       | Sort entries in reverse order                           | [{bdg-info}`generic`](menu-generic) |
+
+## Deprecated Names
+
+| Old Name                | Use this instead                                                 |
+| ----------------------- | ---------------------------------------------------------------- |
+| `<delete-entry>`        | {bdg-warning-line}`Renamed to:` <delete-alias>`                  |
+| `<limit>`               | {bdg-warning-line}`Renamed to:` <limit-entries>`                 |
+| `<mail>`                | {bdg-warning-line}`Renamed to:` <compose-message>`               |
+| `<sort-alias-reverse>`  | {bdg-warning-line}`Renamed to:` <sort-entries-reverse>`          |
+| `<sort-alias>`          | {bdg-warning-line}`Renamed to:` <sort-entries>`                  |
+| `<undelete-entry>`      | {bdg-warning-line}`Renamed to:` <undelete-alias>`                |
+

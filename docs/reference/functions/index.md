@@ -20,8 +20,10 @@ Bindings can be changed with [`:bind`](cmd-bind).
 [Compose](menu-compose)
 [Dialog](menu-dialog)
 [Editor](menu-editor)
+[Fuzzy](menu-fuzzy)
 [Generic](menu-generic)
 [Index](menu-index)
+[List](menu-list)
 [Pager](menu-pager)
 [Pgp](menu-pgp)
 [Postpone](menu-postpone)
@@ -737,8 +739,10 @@ browser
 compose
 dialog
 editor
+fuzzy
 generic
 index2
+list
 pager
 pgp
 postpone

@@ -10,11 +10,22 @@ keywords: neomutt, functions, autocrypt, menu, bindings, keys, encryption, autom
 Manage your Autocrypt encryption accounts.
 You can create, delete, toggle, and set preferences for automatic email encryption keys.
 
-| Function                  | Default Keys | Description                                    |
-|---------------------------|--------------|------------------------------------------------|
-| `<create-account>`        | {kbd}`c`     | Create a new autocrypt account                 |
-| `<delete-account>`        | {kbd}`D`     | Delete the current account                     |
-| `<exit>`                  | {kbd}`q`     | Exit this menu                                 |
-| `<toggle-active>`         | {kbd}`a`     | Toggle the current account active/inactive     |
-| `<toggle-prefer-encrypt>` | {kbd}`p`     | Toggle the current account prefer-encrypt flag |
+Requires `autocrypt`
+
+| Function                  | Default Keys | Description                                                 |
+|---------------------------|--------------|-------------------------------------------------------------|
+| `<create-account>`        | {kbd}`c`     | Create a new Autocrypt account                              |
+| `<delete-account>`        | {kbd}`D`     | Delete the current account                                  |
+| `<toggle-enabled>`        | {kbd}`a`     | Enable/disable the selected account                         |
+| `<toggle-prefer-encrypt>` | {kbd}`p`     | Toggle the prefer-encrypt attribute of the selected account |
+
+## Deprecated Names
+
+| Old Name                            | Use this instead                                                 |
+| -----------------------             | ---------------------------------------------------------------- |
+| `<create-autocrypt-account>`        | {bdg-warning-line}`Renamed to:` <create-account>`                |
+| `<delete-autocrypt-account>`        | {bdg-warning-line}`Renamed to:` <delete-account>`                |
+| `<toggle-active>`                   | {bdg-warning-line}`Renamed to:` <toggle-enabled>`                |
+| `<toggle-autocrypt-enabled>`        | {bdg-warning-line}`Renamed to:` <toggle-enabled>`                |
+| `<toggle-autocrypt-prefer-encrypt>` | {bdg-warning-line}`Renamed to:` <toggle-prefer-encrypt>`         |
 

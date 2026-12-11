@@ -53,7 +53,7 @@ noted).
 | `<scroll-line-down>`           | {kbd}`>`                                    | Scroll down one line                           |
 | `<scroll-line-up>`             | {kbd}`<`                                    | Scroll up one line                             |
 | `<scroll-page-down>`           | {kbd}`<PageDown>`, {kbd}`<Right>`, {kbd}`z` | Scroll down one page                           |
-| `<scroll-page-up>`             | {kbd}`<Left>`, {kbd}`<PageUp>`, {kbd}`Z`    | Scroll up one page                             |
+| `<scroll-page-up>`             | {kbd}`<PageUp>`, {kbd}`<Left>`, {kbd}`Z`    | Scroll up one page                             |
 | `<scroll-selection-to-bottom>` |                                             | Scroll the selection to the bottom of the page |
 | `<scroll-selection-to-middle>` |                                             | Scroll the selection to the middle of the page |
 | `<scroll-selection-to-top>`    |                                             | Scroll the selection to the top of the page    |
@@ -71,10 +71,10 @@ noted).
 
 | Function                   | Default Keys                                          | Description                                |
 |----------------------------|-------------------------------------------------------|--------------------------------------------|
-| `<activate-entry>`         | {kbd}`<Enter>`, {kbd}`<Return>`,{kbd}`<KeypadEnter>`  | Activate the selected entry                |
+| `<activate-entry>`         | {kbd}`<Enter>`, {kbd}`<Return>`, {kbd}`<KeypadEnter>` | Activate the selected entry                |
 | `<select-entry-by-number>` |                                                       | Select an entry by its index number        |
 | `<select-first-entry>`     | {kbd}`<Home>`, {kbd}`=`                               | Select the first entry                     |
-| `<select-last-entry>`      | {kbd}`<End>`, {kbd}`*`                                | Select the last entry                      |
+| `<select-last-entry>`      | {kbd}`<End>`, {kbd}`\*`                               | Select the last entry                      |
 | `<select-next-entry>`      | {kbd}`<Down>`, {kbd}`j`                               | Select the next entry                      |
 | `<select-page-bottom>`     | {kbd}`L`                                              | Select the entry at the bottom of the page |
 | `<select-page-middle>`     | {kbd}`M`                                              | Select the entry in the middle of the page |
@@ -122,38 +122,38 @@ noted).
 
 ## Deprecated Names
 
-| Old Name              | Use this instead                                               |
-|-----------------------|----------------------------------------------------------------|
-| `<bottom-page>`       | {bdg-warning-line}`Renamed to:` `<select-page-bottom>`         |
-| `<current-bottom>`    | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-bottom>` |
-| `<current-middle>`    | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-middle>` |
-| `<current-top>`       | {bdg-warning-line}`Renamed to:` `<scroll-selection-to-top>`    |
-| `<end-cond>`          | {bdg-warning-line}`Renamed to:` `<apply-to-tagged-end>`        |
-| `<enter-command>`     | {bdg-warning-line}`Renamed to:` `<run-command>`                |
-| `<error-history>`     | {bdg-warning-line}`Renamed to:` `<display-log>`                |
-| `<first-entry>`       | {bdg-warning-line}`Renamed to:` `<select-first-entry>`         |
-| `<half-down>`         | {bdg-warning-line}`Renamed to:` `<scroll-half-down>`           |
-| `<half-up>`           | {bdg-warning-line}`Renamed to:` `<scroll-half-up>`             |
-| `<help>`              | {bdg-warning-line}`Renamed to:` `<display-help>`               |
-| `<jump>`              | {bdg-warning-line}`Renamed to:` `<select-entry-by-number>`     |
-| `<last-entry>`        | {bdg-warning-line}`Renamed to:` `<select-last-entry>`          |
-| `<middle-page>`       | {bdg-warning-line}`Renamed to:` `<select-page-middle>`         |
-| `<next-entry>`        | {bdg-warning-line}`Renamed to:` `<select-next-entry>`          |
-| `<next-line>`         | {bdg-warning-line}`Renamed to:` `<scroll-line-down>`           |
-| `<next-page>`         | {bdg-warning-line}`Renamed to:` `<scroll-page-down>`           |
-| `<previous-entry>`    | {bdg-warning-line}`Renamed to:` `<select-previous-entry>`      |
-| `<previous-line>`     | {bdg-warning-line}`Renamed to:` `<scroll-line-up>`             |
-| `<previous-page>`     | {bdg-warning-line}`Renamed to:` `<scroll-page-up>`             |
-| `<refresh>`           | {bdg-warning-line}`Renamed to:` `<redraw-screen>`              |
-| `<search>`            | {bdg-warning-line}`Renamed to:` `<search-forward>`             |
-| `<search-opposite>`   | {bdg-warning-line}`Renamed to:` `<search-previous>`            |
-| `<search-reverse>`    | {bdg-warning-line}`Renamed to:` `<search-backward>`            |
-| `<select-entry>`      | {bdg-warning-line}`Renamed to:` `<activate-entry>`             |
-| `<shell-escape>`      | {bdg-warning-line}`Renamed to:` `<run-shell-command>`          |
-| `<show-log-messages>` | {bdg-warning-line}`Renamed to:` `<display-log>`                |
-| `<tag-entry>`         | {bdg-warning-line}`Renamed to:` `<toggle-tag>`                 |
-| `<tag-prefix>`        | {bdg-warning-line}`Renamed to:` `<apply-to-tagged>`            |
-| `<tag-prefix-cond>`   | {bdg-warning-line}`Renamed to:` `<apply-to-tagged-begin>`      |
-| `<top-page>`          | {bdg-warning-line}`Renamed to:` `<select-page-top>`            |
-| `<what-key>`          | {bdg-warning-line}`Renamed to:` `<view-keycodes>`              |
+| Old Name                | Use this instead                                                 |
+| ----------------------- | ---------------------------------------------------------------- |
+| `<bottom-page>`         | {bdg-warning-line}`Renamed to:` <select-page-bottom>`            |
+| `<current-bottom>`      | {bdg-warning-line}`Renamed to:` <scroll-selection-to-bottom>`    |
+| `<current-middle>`      | {bdg-warning-line}`Renamed to:` <scroll-selection-to-middle>`    |
+| `<current-top>`         | {bdg-warning-line}`Renamed to:` <scroll-selection-to-top>`       |
+| `<end-cond>`            | {bdg-warning-line}`Renamed to:` <apply-to-tagged-end>`           |
+| `<enter-command>`       | {bdg-warning-line}`Renamed to:` <run-command>`                   |
+| `<error-history>`       | {bdg-warning-line}`Renamed to:` <display-log>`                   |
+| `<first-entry>`         | {bdg-warning-line}`Renamed to:` <select-first-entry>`            |
+| `<half-down>`           | {bdg-warning-line}`Renamed to:` <scroll-half-down>`              |
+| `<half-up>`             | {bdg-warning-line}`Renamed to:` <scroll-half-up>`                |
+| `<help>`                | {bdg-warning-line}`Renamed to:` <display-help>`                  |
+| `<jump>`                | {bdg-warning-line}`Renamed to:` <select-entry-by-number>`        |
+| `<last-entry>`          | {bdg-warning-line}`Renamed to:` <select-last-entry>`             |
+| `<middle-page>`         | {bdg-warning-line}`Renamed to:` <select-page-middle>`            |
+| `<next-entry>`          | {bdg-warning-line}`Renamed to:` <select-next-entry>`             |
+| `<next-line>`           | {bdg-warning-line}`Renamed to:` <scroll-line-down>`              |
+| `<next-page>`           | {bdg-warning-line}`Renamed to:` <scroll-page-down>`              |
+| `<previous-entry>`      | {bdg-warning-line}`Renamed to:` <select-previous-entry>`         |
+| `<previous-line>`       | {bdg-warning-line}`Renamed to:` <scroll-line-up>`                |
+| `<previous-page>`       | {bdg-warning-line}`Renamed to:` <scroll-page-up>`                |
+| `<refresh>`             | {bdg-warning-line}`Renamed to:` <redraw-screen>`                 |
+| `<search-opposite>`     | {bdg-warning-line}`Renamed to:` <search-previous>`               |
+| `<search-reverse>`      | {bdg-warning-line}`Renamed to:` <search-backward>`               |
+| `<search>`              | {bdg-warning-line}`Renamed to:` <search-forward>`                |
+| `<select-entry>`        | {bdg-warning-line}`Renamed to:` <activate-entry>`                |
+| `<shell-escape>`        | {bdg-warning-line}`Renamed to:` <run-shell-command>`             |
+| `<show-log-messages>`   | {bdg-warning-line}`Renamed to:` <display-log>`                   |
+| `<tag-entry>`           | {bdg-warning-line}`Renamed to:` <toggle-tag>`                    |
+| `<tag-prefix-cond>`     | {bdg-warning-line}`Renamed to:` <apply-to-tagged-begin>`         |
+| `<tag-prefix>`          | {bdg-warning-line}`Renamed to:` <apply-to-tagged>`               |
+| `<top-page>`            | {bdg-warning-line}`Renamed to:` <select-page-top>`               |
+| `<what-key>`            | {bdg-warning-line}`Renamed to:` <view-keycodes>`                 |
 
