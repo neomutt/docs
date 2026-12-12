@@ -38,22 +38,3 @@ You can navigate directories, sort listings, subscribe to mailboxes, and select 
 | `<sort-entries-reverse>`       | {kbd}`O`       | Sort entries in reverse order                    | [{bdg-info}`generic`](menu-generic) |
 | `<show-mailboxes>`             | {kbd}`.`       | Show list of mailboxes with new mail             |                                     |
 
-
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<buffy-list>`          | {bdg-warning-line}`Renamed to:` <show-mailboxes>`                |
-| `<catchup>`             | {bdg-warning-line}`Renamed to:` <nntp-mark-newsgroup-read>`      |
-| `<change-dir>`          | {bdg-warning-line}`Renamed to:` <goto-directory>`                |
-| `<check-new>`           | {bdg-warning-line}`Renamed to:` <check-stats>`                   |
-| `<descend-directory>`   | {bdg-warning-line}`Renamed to:` <goto-selected-directory>`       |
-| `<display-filename>`    | {bdg-warning-line}`Renamed to:` <show-full-path>`                |
-| `<enter-mask>`          | {bdg-warning-line}`Renamed to:` <limit-entries>`                 |
-| `<mailbox-list>`        | {bdg-warning-line}`Renamed to:` <show-mailboxes>`                |
-| `<select-new>`          | {bdg-warning-line}`Renamed to:` <enter-new-filename>`            |
-| `<sort-reverse>`        | {bdg-warning-line}`Renamed to:` <sort-entries-reverse>`          |
-| `<sort>`                | {bdg-warning-line}`Renamed to:` <sort-entries>`                  |
-| `<uncatchup>`           | {bdg-warning-line}`Renamed to:` <nntp-mark-newsgroup-unread>`    |
-| `<view-file>`           | {bdg-warning-line}`Renamed to:` <display-file>`                  |
-

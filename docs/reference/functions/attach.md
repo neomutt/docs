@@ -33,24 +33,3 @@ You can save, print, pipe, delete, or open attachments, and reply or forward fro
 | `<resend-message>`             | {kbd}`Alt-e`                                          | Use the current message as a template for a new one                         |                                     |
 | `<check-traditional-pgp>`      | {kbd}`Alt-P`                                          | Check whether the email contains an inline PGP signature                    |                                     |
 
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<collapse-parts>`      | {bdg-warning-line}`Renamed to:` <toggle-tree>`                   |
-| `<delete-entry>`        | {bdg-warning-line}`Renamed to:` <delete-attachment>`             |
-| `<display-toggle-weed>` | {bdg-warning-line}`Renamed to:` <display-message-headers>`       |
-| `<edit-type>`           | {bdg-warning-line}`Renamed to:` <edit-content-type>`             |
-| `<followup-message>`    | {bdg-warning-line}`Renamed to:` <nntp-followup-message>`         |
-| `<forward-to-group>`    | {bdg-warning-line}`Renamed to:` <nntp-forward-to-group>`         |
-| `<group-chat-reply>`    | {bdg-warning-line}`Renamed to:` <reply-to-group-chat>`           |
-| `<group-reply>`         | {bdg-warning-line}`Renamed to:` <reply-to-all>`                  |
-| `<pipe-message>`        | {bdg-warning-line}`Renamed to:` <pipe-entry>`                    |
-| `<reply>`               | {bdg-warning-line}`Renamed to:` <reply-to-sender>`               |
-| `<save-entry>`          | {bdg-warning-line}`Renamed to:` <save-attachment>`               |
-| `<undelete-entry>`      | {bdg-warning-line}`Renamed to:` <undelete-attachment>`           |
-| `<view-attach>`         | {bdg-warning-line}`Renamed to:` <display-attachment-default>`    |
-| `<view-mailcap>`        | {bdg-warning-line}`Renamed to:` <display-attachment-mailcap>`    |
-| `<view-pager>`          | {bdg-warning-line}`Renamed to:` <display-attachment-pager>`      |
-| `<view-text>`           | {bdg-warning-line}`Renamed to:` <display-attachment-text>`       |
-

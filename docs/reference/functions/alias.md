@@ -24,14 +24,3 @@ OpAlias OpGeneric
 | `<sort-entries>`         | {kbd}`o`       | Sort entries                                            | [{bdg-info}`generic`](menu-generic) |
 | `<sort-entries-reverse>` | {kbd}`O`       | Sort entries in reverse order                           | [{bdg-info}`generic`](menu-generic) |
 
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<delete-entry>`        | {bdg-warning-line}`Renamed to:` <delete-alias>`                  |
-| `<limit>`               | {bdg-warning-line}`Renamed to:` <limit-entries>`                 |
-| `<mail>`                | {bdg-warning-line}`Renamed to:` <compose-message>`               |
-| `<sort-alias-reverse>`  | {bdg-warning-line}`Renamed to:` <sort-entries-reverse>`          |
-| `<sort-alias>`          | {bdg-warning-line}`Renamed to:` <sort-entries>`                  |
-| `<undelete-entry>`      | {bdg-warning-line}`Renamed to:` <undelete-alias>`                |
-

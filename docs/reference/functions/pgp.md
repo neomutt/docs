@@ -17,11 +17,3 @@ OpPgp OpGeneric
 | `<display-details>` | {kbd}`c`     | Display key/certificate info             |
 | `<show-identity>`   | {kbd}`%`     | Show the identity of the key/certificate |
 
-
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<verify-key>`          | {bdg-warning-line}`Renamed to:` <display-details>`               |
-| `<view-name>`           | {bdg-warning-line}`Renamed to:` <show-identity>`                 |
-

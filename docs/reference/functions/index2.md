@@ -19,7 +19,6 @@ The 'sidebar' menu currently has no default key bindings, so it contributes no r
 
 ## Dialog controls and diagnostics
 
-
 The [generic](menu-generic) menu supplies the shared exit and quit functions.
 The other entries expose diagnostics and passphrase controls.
 
@@ -225,96 +224,4 @@ These functions are available with Notmuch and manage query-based virtual folder
 | `<vfolder-reset-window>`               |              | Reset the time window of the virtual folder to the present | Requires `notmuch` |
 | `<vfolder-shift-window-back>`          |              | Shift the time window of the virtual folder backwards      | Requires `notmuch` |
 | `<vfolder-shift-window-forward>`       |              | Shift the time window of the virtual folder forwards       | Requires `notmuch` |
-
-## Deprecated Names
-
-| Old Name                        | Use this instead                                                       |
-|---------------------------------|------------------------------------------------------------------------|
-| `<alias-dialog>`                | {bdg-warning-line}`Renamed to:` <view-aliases>`                        |
-| `<autocrypt-acct-menu>`         | {bdg-warning-line}`Renamed to:` <view-autocrypt-accounts>`             |
-| `<buffy-list>`                  | {bdg-warning-line}`Renamed to:` <show-mailboxes>`                      |
-| `<catchup>`                     | {bdg-warning-line}`Renamed to:` <nntp-mark-newsgroup-read>`            |
-| `<change-vfolder>`              | DROP                                                                   |
-| `<clear-flag>`                  | {bdg-warning-line}`Renamed to:` <unset-flag>`                          |
-| `<close-all-threads>`           | {bdg-warning-line}`Renamed to:` <fold-all-trees>`                      |
-| `<close-thread>`                | {bdg-warning-line}`Renamed to:` <fold-tree>`                           |
-| `<collapse-all>`                | {bdg-warning-line}`Renamed to:` <toggle-all-trees>`                    |
-| `<collapse-thread>`             | {bdg-warning-line}`Renamed to:` <toggle-tree>`                         |
-| `<decode-copy>`                 | {bdg-warning-line}`Renamed to:` <copy-message-decoded>`                |
-| `<decode-save>`                 | {bdg-warning-line}`Renamed to:` <move-message-decoded>`                |
-| `<decrypt-copy>`                | {bdg-warning-line}`Renamed to:` <copy-message-decrypted>`              |
-| `<decrypt-save>`                | {bdg-warning-line}`Renamed to:` <move-message-decrypted>`              |
-| `<display-address>`             | {bdg-warning-line}`Renamed to:` <show-sender-address>`                 |
-| `<display-toggle-weed>`         | {bdg-warning-line}`Renamed to:` <display-message-headers>`             |
-| `<edit-label>`                  | {bdg-warning-line}`Renamed to:` <edit-x-label>`                        |
-| `<edit-or-view-raw-message>`    | {bdg-warning-line}`Renamed to:` <edit-raw-message>`                    |
-| `<edit-type>`                   | {bdg-warning-line}`Renamed to:` <edit-content-type>`                   |
-| `<edit>`                        | {bdg-warning-line}`Renamed to:` <edit-raw-message>`                    |
-| `<entire-thread>`               | {bdg-warning-line}`Renamed to:` <fetch-entire-thread>`                 |
-| `<fetch-mail>`                  | {bdg-warning-line}`Renamed to:` <pop-fetch-mail>`                      |
-| `<flag-message>`                | {bdg-warning-line}`Renamed to:` <toggle-important-flag>`               |
-| `<followup-message>`            | {bdg-warning-line}`Renamed to:` <nntp-followup-message>`               |
-| `<forward-to-group>`            | {bdg-warning-line}`Renamed to:` <nntp-forward-to-group>`               |
-| `<get-children>`                | {bdg-warning-line}`Renamed to:` <nntp-get-children>`                   |
-| `<get-message>`                 | {bdg-warning-line}`Renamed to:` <nntp-get-message>`                    |
-| `<get-parent>`                  | {bdg-warning-line}`Renamed to:` <nntp-get-parent>`                     |
-| `<group-chat-reply>`            | {bdg-warning-line}`Renamed to:` <reply-to-group-chat>`                 |
-| `<group-reply>`                 | {bdg-warning-line}`Renamed to:` <reply-to-all>`                        |
-| `<limit-current-thread>`        | {bdg-warning-line}`Renamed to:` <limit-thread>`                        |
-| `<limit>`                       | {bdg-warning-line}`Renamed to:` <limit-entries>`                       |
-| `<list-action>`                 | {bdg-warning-line}`Renamed to:` <view-list-actions>`                   |
-| `<mail-key>`                    | {bdg-warning-line}`Renamed to:` <send-pgp-key>`                        |
-| `<mail>`                        | {bdg-warning-line}`Renamed to:` <compose-message>`                     |
-| `<mailbox-list>`                | {bdg-warning-line}`Renamed to:` <show-mailboxes>`                      |
-| `<mark-message>`                | {bdg-warning-line}`Renamed to:` <create-message-hotkey>`               |
-| `<modify-labels-then-hide>`     | {bdg-warning-line}`Renamed to:` <edit-tags-then-hide>`                 |
-| `<modify-labels>`               | {bdg-warning-line}`Renamed to:` <edit-tags>`                           |
-| `<modify-tags-then-hide>`       | {bdg-warning-line}`Renamed to:` <edit-tags-then-hide>`                 |
-| `<modify-tags>`                 | {bdg-warning-line}`Renamed to:` <edit-tags>`                           |
-| `<next-new-then-unread>`        | {bdg-warning-line}`Renamed to:` <select-next-new-or-unread-entry>`     |
-| `<next-new>`                    | {bdg-warning-line}`Renamed to:` <select-next-new-entry>`               |
-| `<next-subthread>`              | {bdg-warning-line}`Renamed to:` <select-next-subtree>`                 |
-| `<next-thread>`                 | {bdg-warning-line}`Renamed to:` <select-next-tree>`                    |
-| `<next-undeleted>`              | {bdg-warning-line}`Renamed to:` <select-next-undeleted-entry>`         |
-| `<next-unread-mailbox>`         | {bdg-warning-line}`Renamed to:` <select-next-unread-mailbox>`          |
-| `<next-unread>`                 | {bdg-warning-line}`Renamed to:` <select-next-unread-entry>`            |
-| `<open-all-threads>`            | {bdg-warning-line}`Renamed to:` <unfold-all-trees>`                    |
-| `<open-thread>`                 | {bdg-warning-line}`Renamed to:` <unfold-tree>`                         |
-| `<parent-message>`              | {bdg-warning-line}`Renamed to:` <select-tree-parent-entry>`            |
-| `<pipe-message>`                | {bdg-warning-line}`Renamed to:` <pipe-entry>`                          |
-| `<post-message>`                | {bdg-warning-line}`Renamed to:` <nntp-post-message>`                   |
-| `<previous-new-then-unread>`    | {bdg-warning-line}`Renamed to:` <select-previous-new-or-unread-entry>` |
-| `<previous-new>`                | {bdg-warning-line}`Renamed to:` <select-previous-new-entry>`           |
-| `<previous-subthread>`          | {bdg-warning-line}`Renamed to:` <select-previous-subtree>`             |
-| `<previous-thread>`             | {bdg-warning-line}`Renamed to:` <select-previous-tree>`                |
-| `<previous-undeleted>`          | {bdg-warning-line}`Renamed to:` <select-previous-undeleted-entry>`     |
-| `<previous-unread-mailbox>`     | {bdg-warning-line}`Renamed to:` <select-previous-unread-mailbox>`      |
-| `<previous-unread>`             | {bdg-warning-line}`Renamed to:` <select-previous-unread-entry>`        |
-| `<print-message>`               | {bdg-warning-line}`Renamed to:` <print-entry>`                         |
-| `<quasi-delete>`                | {bdg-warning-line}`Renamed to:` <hide-message>`                        |
-| `<query>`                       | {bdg-warning-line}`Renamed to:` <view-address-query>`                  |
-| `<read-subthread>`              | {bdg-warning-line}`Renamed to:` <mark-subthread-read>`                 |
-| `<read-thread>`                 | {bdg-warning-line}`Renamed to:` <mark-thread-read>`                    |
-| `<recall-message>`              | {bdg-warning-line}`Renamed to:` <recall-draft-message>`                |
-| `<reconstruct-thread>`          | {bdg-warning-line}`Renamed to:` <nntp-reconstruct-thread>`             |
-| `<reply-all>`                   | {bdg-warning-line}`Renamed to:` <reply-to-all>`                        |
-| `<reply-group-chat>`            | {bdg-warning-line}`Renamed to:` <reply-to-group-chat>`                 |
-| `<reply-sender>`                | {bdg-warning-line}`Renamed to:` <reply-to-sender>`                     |
-| `<reply>`                       | {bdg-warning-line}`Renamed to:` <reply-to-sender>`                     |
-| `<root-message>`                | {bdg-warning-line}`Renamed to:` <select-tree-root-entry>`              |
-| `<save-message>`                | {bdg-warning-line}`Renamed to:` <move-message>`                        |
-| `<select-previous-unread>`      | {bdg-warning-line}`Renamed to:` <select-previous-unread-entry>`        |
-| `<sort-mailbox>`                | {bdg-warning-line}`Renamed to:` <sort-entries>`                        |
-| `<sort-reverse>`                | {bdg-warning-line}`Renamed to:` <sort-entries-reverse>`                |
-| `<tag-subthread>`               | {bdg-warning-line}`Renamed to:` <toggle-tag-subtree>`                  |
-| `<tag-thread>`                  | {bdg-warning-line}`Renamed to:` <toggle-tag-tree>`                     |
-| `<toggle-new>`                  | {bdg-warning-line}`Renamed to:` <toggle-new-flag>`                     |
-| `<toggle-read>`                 | {bdg-warning-line}`Renamed to:` <toggle-read-messages>`                |
-| `<toggle-write>`                | {bdg-warning-line}`Renamed to:` <toggle-mailbox-readonly>`             |
-| `<vfolder-from-query-readonly>` | {bdg-warning-line}`Renamed to:` <vfolder-create-from-query-readonly>`  |
-| `<vfolder-from-query>`          | {bdg-warning-line}`Renamed to:` <vfolder-create-from-query>`           |
-| `<vfolder-window-backward>`     | {bdg-warning-line}`Renamed to:` <vfolder-shift-window-back>`           |
-| `<vfolder-window-forward>`      | {bdg-warning-line}`Renamed to:` <vfolder-shift-window-forward>`        |
-| `<vfolder-window-reset>`        | {bdg-warning-line}`Renamed to:` <vfolder-reset-window>`                |
-| `<view-raw-message>`            | {bdg-warning-line}`Renamed to:` <edit-raw-message-readonly>`           |
 

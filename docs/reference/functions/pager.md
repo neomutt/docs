@@ -28,18 +28,3 @@ OpPager OpIndex OpSidebar OpGeneric
 | `<toggle-quoted-text>`              | {kbd}`T`                                              | Show/hide quoted text                    |                                     |
 | `<toggle-search-highlighting>`      | {kbd}`<Backslash>`                                    | Show/hide highlighting of search matches |                                     |
 
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<bottom>`              | {bdg-warning-line}`Renamed to:` <select-last-entry>`             |
-| `<buffy-list>`          | {bdg-warning-line}`Renamed to:` <show-mailboxes>`                |
-| `<error-history>`       | {bdg-warning-line}`Renamed to:` <display-log>`                   |
-| `<mark-as-new>`         | {bdg-warning-line}`Renamed to:` <toggle-new-flag>`               |
-| `<search-toggle>`       | {bdg-warning-line}`Renamed to:` <toggle-search-highlighting>`    |
-| `<skip-quoted>`         | {bdg-warning-line}`Renamed to:` <skip-quoted-text>`              |
-| `<tag-message>`         | {bdg-warning-line}`Renamed to:` <toggle-tag>`                    |
-| `<toggle-quoted>`       | {bdg-warning-line}`Renamed to:` <toggle-quoted-text>`            |
-| `<top>`                 | {bdg-warning-line}`Renamed to:` <select-first-entry>`            |
-
-

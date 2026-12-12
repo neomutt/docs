@@ -18,10 +18,3 @@ OpPostpone OpGeneric
 | `<delete-message>`   | {kbd}`d`     | Mark the current message for deletion (executed on exit or sync) |                                     |
 | `<undelete-message>` | {kbd}`u`     | Unmark the current message for deletion                          |                                     |
 
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<delete-entry>`        | {bdg-warning-line}`Renamed to:` <delete-message>`                |
-| `<undelete-entry>`      | {bdg-warning-line}`Renamed to:` <undelete-message>`              |
-

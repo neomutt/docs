@@ -44,13 +44,3 @@ It supports cursor movement, word editing, tab-completion and command history.
 | `<redraw-screen>`                 | {kbd}`Ctrl-L`                     | Clear and redraw the screen                            |
 | `<display-help>`                  | {kbd}`Alt-?`                      | Display the help screen                                |
 
-## Deprecated Names
-
-| Old Name          | Use this instead                                                 |
-|-------------------|------------------------------------------------------------------|
-| `<buffy-cycle>`   | {bdg-warning-line}`Renamed to:` <complete-mailbox>`              |
-| `<help>`          | {bdg-warning-line}`Renamed to:` <display-help>`                  |
-| `<history-down>`  | {bdg-warning-line}`Renamed to:` <history-select-next-entry>`     |
-| `<history-up>`    | {bdg-warning-line}`Renamed to:` <history-select-previous-entry>` |
-| `<mailbox-cycle>` | {bdg-warning-line}`Renamed to:` <complete-mailbox>`              |
-

@@ -19,13 +19,3 @@ Requires `autocrypt`
 | `<toggle-enabled>`        | {kbd}`a`     | Enable/disable the selected account                         |
 | `<toggle-prefer-encrypt>` | {kbd}`p`     | Toggle the prefer-encrypt attribute of the selected account |
 
-## Deprecated Names
-
-| Old Name                            | Use this instead                                                 |
-| -----------------------             | ---------------------------------------------------------------- |
-| `<create-autocrypt-account>`        | {bdg-warning-line}`Renamed to:` <create-account>`                |
-| `<delete-autocrypt-account>`        | {bdg-warning-line}`Renamed to:` <delete-account>`                |
-| `<toggle-active>`                   | {bdg-warning-line}`Renamed to:` <toggle-enabled>`                |
-| `<toggle-autocrypt-enabled>`        | {bdg-warning-line}`Renamed to:` <toggle-enabled>`                |
-| `<toggle-autocrypt-prefer-encrypt>` | {bdg-warning-line}`Renamed to:` <toggle-prefer-encrypt>`         |
-

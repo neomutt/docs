@@ -23,14 +23,3 @@ You can search for contacts, create aliases from the results, and compose messag
 | `<untag-pattern>`        | {kbd}`Ctrl-T`  | Untag entries matching a pattern                             | [{bdg-info}`generic`](menu-generic) |
 | `<view-address-query>`   | {kbd}`Q`       | Replace the contacts with a new external address book lookup |                                     |
 
-## Deprecated Names
-
-| Old Name                | Use this instead                                                 |
-| ----------------------- | ---------------------------------------------------------------- |
-| `<limit>`               | {bdg-warning-line}`Renamed to:` <limit-entries>`                 |
-| `<mail>`                | {bdg-warning-line}`Renamed to:` <compose-message>`               |
-| `<query-append>`        | {bdg-warning-line}`Renamed to:` <append-address-query>`          |
-| `<query>`               | {bdg-warning-line}`Renamed to:` <view-address-query>`            |
-| `<sort-reverse>`        | {bdg-warning-line}`Renamed to:` <sort-entries-reverse>`          |
-| `<sort>`                | {bdg-warning-line}`Renamed to:` <sort-entries>`                  |
-

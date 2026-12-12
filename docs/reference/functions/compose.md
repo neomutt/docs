@@ -96,36 +96,3 @@ OpCompose OpGeneric
 | `<preview-scroll-page-down>` | {kbd}`<PageDown>` | Scroll down one page in the preview    |                |
 | `<preview-scroll-page-up>`   | {kbd}`<PageUp>`   | Scroll up one page in the preview      |                |
 
-## Deprecated Names
-
-| Old Name                       | Use this instead                                                  |
-| -----------------------        | ----------------------------------------------------------------  |
-| `<attach-key>`                 | {bdg-warning-line}`Renamed to:` <attach-pgp-key>`                 |
-| `<autocrypt-menu>`             | {bdg-warning-line}`Renamed to:` <view-autocrypt-options>`         |
-| `<copy-file>`                  | {bdg-warning-line}`Renamed to:` <save-attachment>`                |
-| `<display-toggle-weed>`        | {bdg-warning-line}`Renamed to:` <display-message-headers>`        |
-| `<edit-description>`           | {bdg-warning-line}`Renamed to:` <edit-content-description>`       |
-| `<edit-encoding>`              | {bdg-warning-line}`Renamed to:` <edit-content-transfer-encoding>` |
-| `<edit-fcc>`                   | {bdg-warning-line}`Renamed to:` <edit-sent-mailbox>`              |
-| `<edit-language>`              | {bdg-warning-line}`Renamed to:` <edit-content-language>`          |
-| `<edit-mime>`                  | {bdg-warning-line}`Renamed to:` <edit-mime>`                      |
-| `<edit-type>`                  | {bdg-warning-line}`Renamed to:` <edit-content-id>`                |
-| `<filter-entry>`               | {bdg-warning-line}`Renamed to:` <filter-attachment>`              |
-| `<ispell>`                     | {bdg-warning-line}`Renamed to:` <check-spelling>`                 |
-| `<move-down>`                  | {bdg-warning-line}`Renamed to:` <move-attachment-down>`           |
-| `<move-up>`                    | {bdg-warning-line}`Renamed to:` <move-attachment-up>`             |
-| `<new-mime>`                   | {bdg-warning-line}`Renamed to:` <attach-new-mime>`                |
-| `<pgp-menu>`                   | {bdg-warning-line}`Renamed to:` <view-pgp-options>`               |
-| `<pipe-message>`               | {bdg-warning-line}`Renamed to:` <pipe-entry>`                     |
-| `<preview-select-first-entry>` | {bdg-warning-line}`Renamed to:` <preview-scroll-home>`            |
-| `<preview-select-last-entry>`  | {bdg-warning-line}`Renamed to:` <preview-scroll-end>`             |
-| `<rename-attachment>`          | {bdg-warning-line}`Renamed to:` <edit-attachment-name>`           |
-| `<rename-file>`                | {bdg-warning-line}`Renamed to:` <rename-file-on-disk>`            |
-| `<smime-menu>`                 | {bdg-warning-line}`Renamed to:` <view-smime-options>`             |
-| `<ungroup-attachment>`         | {bdg-warning-line}`Renamed to:` <ungroup-attachments>`            |
-| `<view-attach>`                | {bdg-warning-line}`Renamed to:` <display-attachment-default>`     |
-| `<view-mailcap>`               | {bdg-warning-line}`Renamed to:` <display-attachment-mailcap>`     |
-| `<view-pager>`                 | {bdg-warning-line}`Renamed to:` <display-attachment-pager>`       |
-| `<view-text>`                  | {bdg-warning-line}`Renamed to:` <display-attachment-text>`        |
-| `<write-fcc>`                  | {bdg-warning-line}`Renamed to:` <save-message-copy>`              |
-

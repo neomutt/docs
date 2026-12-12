@@ -41,19 +41,3 @@ OpSidebar OpEditor
 
 The default keys are only accessible in "sidebar search" mode.
 
-## Deprecated Names
-
-| Old Name                   | Use this instead                                                     |
-| -----------------------    | ----------------------------------------------------------------     |
-| `<sidebar-first>`          | {bdg-warning-line}`Renamed to:` <sidebar-select-first-entry>`        |
-| `<sidebar-last>`           | {bdg-warning-line}`Renamed to:` <sidebar-select-last-entry>`         |
-| `<sidebar-next-new>`       | {bdg-warning-line}`Renamed to:` <sidebar-select-next-new-entry>`     |
-| `<sidebar-next>`           | {bdg-warning-line}`Renamed to:` <sidebar-select-next-entry>`         |
-| `<sidebar-open>`           | {bdg-warning-line}`Renamed to:` <sidebar-activate-entry>`            |
-| `<sidebar-page-down>`      | {bdg-warning-line}`Renamed to:` <sidebar-scroll-page-down>`          |
-| `<sidebar-page-up>`        | {bdg-warning-line}`Renamed to:` <sidebar-scroll-page-up>`            |
-| `<sidebar-prev-new>`       | {bdg-warning-line}`Renamed to:` <sidebar-select-previous-new-entry>` |
-| `<sidebar-prev>`           | {bdg-warning-line}`Renamed to:` <sidebar-select-previous-entry>`     |
-| `<sidebar-start-search>`   | {bdg-warning-line}`Renamed to:` <sidebar-search>`                    |
-| `<sidebar-toggle-virtual>` | DROP                                                                 |
-
