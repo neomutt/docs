@@ -53,7 +53,7 @@ Whether threads are in use is now orthogonal from how messages are sorted.
 ### Functions
 
 The "Use Threads" feature adds no new functions to NeoMutt.
-The existing functions [`<sort-mailbox>`](fn-sort-mailbox) and [`<sort-reverse>`](fn-sort-reverse) are updated to toggle the state of [`$use_threads`](cfg-use-threads) once it has been set, while preserving backwards-compatible behavior on [`$sort`](cfg-sort) if this feature is not used.
+The existing functions [`<sort-entries>`](fn-sort-entries) and [`<sort-entries-reverse>`](fn-sort-entries-reverse) are updated to toggle the state of [`$use_threads`](cfg-use-threads) once it has been set, while preserving backwards-compatible behavior on [`$sort`](cfg-sort) if this feature is not used.
 
 ### Variables
 
@@ -97,10 +97,10 @@ The "Use Threads" feature also modifies the existing config option [`$status_for
 
 ```neomuttrc
 # Default configuration: flat view sorted by date
-# selecting threads with <sort-mailbox> changes $sort
+# selecting threads with <sort-entries> changes $sort
 # set use_threads=unset sort=date sort_aux=date
 # Modern configuration: explicit flat view sorted by date
-# selecting threads with <sort-mailbox> changes $use_threads
+# selecting threads with <sort-entries> changes $use_threads
 set use_threads=no sort=date sort_aux=date
 ```
 

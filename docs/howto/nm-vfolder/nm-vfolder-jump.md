@@ -38,7 +38,7 @@ Expected result: NeoMutt switches to the named virtual mailbox.
 
 ## Run an Ad-Hoc Query
 
-1. Bind [`<vfolder-from-query>`](fn-vfolder-from-query):
+1. Bind [`<vfolder-create-from-query>`](fn-vfolder-create-from-query):
 
 ```neomuttrc
 bind index,pager \eX vfolder-from-query

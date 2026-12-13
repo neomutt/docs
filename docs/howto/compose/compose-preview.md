@@ -27,10 +27,10 @@ NeoMutt shows you a preview of the message you are about to send in the compose 
 
 The message preview is controlled by the following functions.
 
-| Menus   | Function              | Description                           | Default      |
-|---------|-----------------------|---------------------------------------|--------------|
-| compose | [`<preview-page-down>`](fn-preview-page-down) | Show the next page of the message     | {kbd}`<PageDown>` |
-| compose | [`<preview-page-up>`](fn-preview-page-up)   | Show the previous page of the message | {kbd}`<PageUp>`   |
+| Menus   | Function                                                    | Description                           | Default           |
+|---------|-------------------------------------------------------------|---------------------------------------|-------------------|
+| compose | [`<preview-scroll-page-down>`](fn-preview-scroll-page-down) | Show the next page of the message     | {kbd}`<PageDown>` |
+| compose | [`<preview-scroll-page-up>`](fn-preview-scroll-page-up)     | Show the previous page of the message | {kbd}`<PageUp>`   |
 
 :::{admonition} 📷 Screenshot Needed
 :class: tip

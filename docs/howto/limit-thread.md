@@ -9,7 +9,7 @@ keywords: limit, thread, limit-current-thread, focus, filter, index, narrow view
 ## Introduction
 
 This feature adds a new way of using the **Limit Command**.
-The [`<limit-current-thread>`](fn-limit-current-thread) function restricts the view to just the current thread.
+The [`<limit-thread>`](fn-limit-thread) function restricts the view to just the current thread.
 Setting the limit (the {kbd}`l` key) to "all" will restore the full email list.
 
 :::{admonition} 📷 Screenshot Needed
@@ -17,7 +17,7 @@ Setting the limit (the {kbd}`l` key) to "all" will restore the full email list.
 
 **Subject:** Limited view of a single thread
 
-**Description:** The NeoMutt index after invoking [`<limit-current-thread>`](fn-limit-current-thread), showing only the messages belonging to one thread (with tree-style indentation) while all other messages are hidden.
+**Description:** The NeoMutt index after invoking [`<limit-thread>`](fn-limit-thread), showing only the messages belonging to one thread (with tree-style indentation) while all other messages are hidden.
 The status bar should indicate that a limit is active.
 
 **Highlights:** How the index shows only the focused thread with its reply structure, the "limited" indicator in the status bar, and the reduced message count compared to the full mailbox.
@@ -28,9 +28,9 @@ The status bar should indicate that a limit is active.
 Limit-current-thread adds the following function to NeoMutt.
 By default, it is not bound to a key.
 
-| Menus | Function                 | Description                  |
-|-------|--------------------------|------------------------------|
-| index | [`<limit-current-thread>`](fn-limit-current-thread) | Limit view to current thread |
+| Menus | Function                            | Description                  |
+|-------|-------------------------------------|------------------------------|
+| index | [`<limit-thread>`](fn-limit-thread) | Limit view to current thread |
 
 ## neomuttrc
 

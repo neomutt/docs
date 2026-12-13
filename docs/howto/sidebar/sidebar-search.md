@@ -30,12 +30,12 @@ For example, typing "mlnd" is enough to reach "mailinglists/neomutt-dev".
 
 ## Functions
 
-| Menus   | Default Key | Function                 | Description              |
-|---------|-------------|--------------------------|--------------------------|
-| sidebar |             | [`<sidebar-start-search>`](fn-sidebar-start-search) | Fuzzy search the sidebar |
+| Menus   | Default Key | Function                                            | Description              |
+|---------|-------------|-----------------------------------------------------|--------------------------|
+| sidebar |             | [`<sidebar-search>`](fn-sidebar-search)             | Fuzzy search the sidebar |
 | sidebar |             | [`<sidebar-abort-search>`](fn-sidebar-abort-search) | Close the sidebar search |
 
-The search is started with the [`<sidebar-start-search>`](fn-sidebar-start-search) function.
+The search is started with the [`<sidebar-search>`](fn-sidebar-search) function.
 It has no default keybinding, so you must add one yourself.
 A natural choice is {kbd}`Ctrl-S`.
 
@@ -65,11 +65,11 @@ closes the search prompt without making a selection.
 The full set of line-editor keybindings is available for editing the search pattern.
 Examples include:
 
-- [`<backward-char>`](fn-backward-char)/[`<forward-char>`](fn-forward-char) — move the cursor left or right
-- [`<bol>`](fn-bol)/[`<eol>`](fn-eol) — jump to the start or end of the pattern
-- [`<backward-word>`](fn-backward-word)/[`<forward-word>`](fn-forward-word) — skip a word at a time
-- {kbd}`<Backspace>`/[`<delete-char>`](fn-delete-char) — delete a character
-- [`<kill-word>`](fn-kill-word)/[`<kill-eol>`](fn-kill-eol) — delete to end of word or line
+- [`<move-char-left>`](fn-move-char-left)/[`<move-char-right>`](fn-move-char-right) — move the cursor left or right
+- [`<move-line-start>`](fn-move-line-start)/[`<move-line-end>`](fn-move-line-end) — jump to the start or end of the pattern
+- [`<move-word-left>`](fn-move-word-left)/[`<move-word-right>`](fn-move-word-right) — skip a word at a time
+- {kbd}`<Backspace>`/[`<delete-next-char>`](fn-delete-next-char) — delete a character
+- [`<delete-prev-word>`](fn-delete-prev-word)/[`<delete-to-line-end>`](fn-delete-to-line-end) — delete to end of word or line
 
 Any binding defined in the `editor` map can be used; use [`:bind`](cmd-bind) with the `editor` map to customise them.
 

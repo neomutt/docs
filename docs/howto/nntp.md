@@ -79,27 +79,27 @@ The hierarchy is also used to store header cache if NeoMutt was compiled with [h
 NNTP adds the following functions to NeoMutt.
 By default, none of them are bound to keys.
 
-| Menus              | Function                      | Description                                    |
-|--------------------|-------------------------------|------------------------------------------------|
-| browser,index      | [`<catchup>`](fn-catchup)                   | Mark all articles in newsgroup as read         |
-| index,pager        | [`<change-newsgroup>`](fn-change-newsgroup)          | Open a different newsgroup                     |
-| compose            | [`<edit-followup-to>`](fn-edit-followup-to)          | Edit the Followup-To field                     |
-| compose            | [`<edit-newsgroups>`](fn-edit-newsgroups)           | Edit the newsgroups list                       |
-| compose            | [`<edit-x-comment-to>`](fn-edit-x-comment-to)         | Edit the X-Comment-To field                    |
-| attach,index,pager | [`<followup-message>`](fn-followup-message)          | Followup to newsgroup                          |
-| index,pager        | [`<post-message>`](fn-post-message)              | Post message to newsgroup                      |
-| browser            | [`<reload-active>`](fn-reload-active)             | Load list of all newsgroups from NNTP server   |
-| browser            | [`<subscribe>`](fn-subscribe)                 | Subscribe to current mbox (IMAP/NNTP only)     |
-| browser            | [`<subscribe-pattern>`](fn-subscribe-pattern)         | Subscribe to newsgroups matching a pattern     |
-| browser            | [`<uncatchup>`](fn-uncatchup)                 | Mark all articles in newsgroup as unread       |
-| browser            | [`<unsubscribe>`](fn-unsubscribe)               | Unsubscribe from current mbox (IMAP/NNTP only) |
-| browser            | [`<unsubscribe-pattern>`](fn-unsubscribe-pattern)       | Unsubscribe from newsgroups matching a pattern |
-| index,pager        | [`<change-newsgroup-readonly>`](fn-change-newsgroup-readonly) | Open a different newsgroup in read only mode   |
-| attach,index,pager | [`<forward-to-group>`](fn-forward-to-group)          | Forward to newsgroup                           |
-| index              | [`<get-children>`](fn-get-children)              | Get all children of the current message        |
-| index              | [`<get-parent>`](fn-get-parent)                | Get parent of the current message              |
-| index              | [`<reconstruct-thread>`](fn-reconstruct-thread)        | Reconstruct thread containing current message  |
-| index              | [`<get-message>`](fn-get-message)               | Get message with Message-ID                    |
+| Menus              | Function                                                        | Description                                    |
+|--------------------|-----------------------------------------------------------------|------------------------------------------------|
+| browser,index      | [`<nntp-mark-newsgroup-read>`](fn-nntp-mark-newsgroup-read)     | Mark all articles in newsgroup as read         |
+| index,pager        | [`<change-newsgroup>`](fn-change-newsgroup)                     | Open a different newsgroup                     |
+| compose            | [`<edit-followup-to>`](fn-edit-followup-to)                     | Edit the Followup-To field                     |
+| compose            | [`<edit-newsgroups>`](fn-edit-newsgroups)                       | Edit the newsgroups list                       |
+| compose            | [`<edit-x-comment-to>`](fn-edit-x-comment-to)                   | Edit the X-Comment-To field                    |
+| attach,index,pager | [`<nntp-followup-message>`](fn-nntp-followup-message)           | Followup to newsgroup                          |
+| index,pager        | [`<nntp-post-message>`](fn-nntp-post-message)                   | Post message to newsgroup                      |
+| browser            | [`<reload-active>`](fn-reload-active)                           | Load list of all newsgroups from NNTP server   |
+| browser            | [`<subscribe>`](fn-subscribe)                                   | Subscribe to current mbox (IMAP/NNTP only)     |
+| browser            | [`<subscribe-pattern>`](fn-subscribe-pattern)                   | Subscribe to newsgroups matching a pattern     |
+| browser            | [`<nntp-mark-newsgroup-unread>`](fn-nntp-mark-newsgroup-unread) | Mark all articles in newsgroup as unread       |
+| browser            | [`<unsubscribe>`](fn-unsubscribe)                               | Unsubscribe from current mbox (IMAP/NNTP only) |
+| browser            | [`<unsubscribe-pattern>`](fn-unsubscribe-pattern)               | Unsubscribe from newsgroups matching a pattern |
+| index,pager        | [`<change-newsgroup-readonly>`](fn-change-newsgroup-readonly)   | Open a different newsgroup in read only mode   |
+| attach,index,pager | [`<nntp-forward-to-group>`](fn-nntp-forward-to-group)           | Forward to newsgroup                           |
+| index              | [`<nntp-get-children>`](fn-nntp-get-children)                   | Get all children of the current message        |
+| index              | [`<nntp-get-parent>`](fn-nntp-get-parent)                       | Get parent of the current message              |
+| index              | [`<nntp-reconstruct-thread>`](fn-nntp-reconstruct-thread)       | Reconstruct thread containing current message  |
+| index              | [`<nntp-get-message>`](fn-nntp-get-message)                     | Get message with Message-ID                    |
 
 ## neomuttrc
 

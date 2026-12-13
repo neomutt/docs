@@ -53,7 +53,7 @@ COMMAND $BROWSER
 2. Add a macro to NeoMutt:
 
 ```neomuttrc
-macro index,pager \cb "<pipe-message>urlview<Enter>" "Extract and open URLs"
+macro index,pager \cb "<pipe-entry>urlview<Enter>" "Extract and open URLs"
 ```
 
 3. Open a message containing links and press {kbd}`Ctrl-B`.
@@ -73,7 +73,7 @@ pip install urlscan
 2. Add the NeoMutt macro:
 
 ```neomuttrc
-macro index,pager \cb "<pipe-message>urlscan<Enter>" "Extract and open URLs"
+macro index,pager \cb "<pipe-entry>urlscan<Enter>" "Extract and open URLs"
 ```
 
 3. Press {kbd}`Ctrl-B` on a message with links.
@@ -105,7 +105,7 @@ Expected result: selected URLs open in the configured browser.
 
 ## Pipe Only the Message Body
 
-By default, [`<pipe-message>`](fn-pipe-message) sends the full message including headers.
+By default, [`<pipe-entry>`](fn-pipe-entry) sends the full message including headers.
 To send only the decoded body:
 
 ```neomuttrc
@@ -119,7 +119,7 @@ Expected result: urlview/urlscan receives clean body text without header noise.
 urlscan can copy a URL to the clipboard instead of opening it.
 
 ```neomuttrc
-macro index,pager \cb "<pipe-message>urlscan --pipe 'xclip -selection clipboard'<Enter>" "Copy URL to clipboard"
+macro index,pager \cb "<pipe-entry>urlscan --pipe 'xclip -selection clipboard'<Enter>" "Copy URL to clipboard"
 ```
 
 Expected result: selecting a URL copies it to the system clipboard.

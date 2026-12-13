@@ -24,11 +24,11 @@ By default, none of them are bound to keys.
 
 | Menus       | Function                    | Description                                                                                                                                                                                  |
 |-------------|-----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| index,pager | [`<modify-labels>`](fn-modify-labels)           | add, remove, or toggle tags:                                                                                                                                                                 |
+| index,pager | [`<edit-tags>`](fn-edit-tags)           | add, remove, or toggle tags:                                                                                                                                                                 |
 |             |                             | IMAP: edit the tags list                                                                                                                                                                     |
 |             |                             | Notmuch: [+]\<tag\> to add, -\<tag\> to remove, !\<tag\> to toggle(notmuch) tags.                                                                                                            |
 |             |                             | Note: Tab completion of tag names is available                                                                                                                                               |
-| index,pager | [`<modify-labels-then-hide>`](fn-modify-labels-then-hide) | add, remove, or toggle tags                                                                                                                                                                  |
+| index,pager | [`<edit-tags-then-hide>`](fn-edit-tags-then-hide) | add, remove, or toggle tags                                                                                                                                                                  |
 |             |                             | IMAP: edit the tags list                                                                                                                                                                     |
 |             |                             | Notmuch: [+]\<tag\> to add, -\<tag\> to remove, !\<tag\> to toggle labels and then hide or unhide the message by changing the "quasi-deleted" to match if it would be shown when requerying. |
 |             |                             | Normal redisplay rules apply here, so the user must call \<sync-mailbox\> for the changes to be displayed.                                                                                   |
@@ -67,7 +67,7 @@ set hidden_tags = "unread,draft,flagged,passed,replied,attachment,signed,encrypt
 # modify (notmuch/imap) tags
 bind index,pager ` modify-labels
 # modify (notmuch/imap) tag non-interactively.
-macro index,pager tt "<modify-labels>!todo\n" "Toggle the 'todo' tag"
+macro index,pager tt "<edit-tags>!todo\n" "Toggle the 'todo' tag"
 # modify labels and then hide message
 # bind index,pager ??? modify-labels-then-hide
 # --------------------------------------------------------------------------

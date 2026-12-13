@@ -67,7 +67,7 @@ You can also use the form {kbd}`<177>`, which allows octal numbers with an arbit
 | {kbd}`<Right>`       | right arrow                 |
 | {kbd}`<PageUp>`      | Page Up                     |
 | {kbd}`<PageDown>`    | Page Down                   |
-| {kbd}`<Backspace>`   | Backspace                   |
+| {kbd}`<delete-prev-char>`   | Backspace                   |
 | {kbd}`<Delete>`      | Delete                      |
 | {kbd}`<Insert>`      | Insert                      |
 | {kbd}`<Enter>`       | Enter                       |
@@ -79,7 +79,7 @@ You can also use the form {kbd}`<177>`, which allows octal numbers with an arbit
 | {kbd}`<F1>`          | function key 1              |
 | {kbd}`<F10>`         | function key 10             |
 
-The [`<what-key>`](fn-what-key) function can be used to explore keycode and symbolic names for other keys on your keyboard.
+The [`<view-keycodes>`](fn-view-keycodes) function can be used to explore keycode and symbolic names for other keys on your keyboard.
 Executing this function will display information about each key pressed, until terminated by {kbd}`Ctrl-G`.
 
 :::{admonition} 📷 Screenshot Needed
@@ -119,20 +119,20 @@ To prevent NeoMutt from becoming unusable some fallback key bindings are added a
 
 ### Fallback Key Bindings
 
-| Menu    | Key               | Bound Function      |
-|---------|-------------------|---------------------|
-| generic | {kbd}`<Enter>`     | [`<select-entry>`](fn-select-entry)      |
-| generic | {kbd}`<Return>`    | [`<select-entry>`](fn-select-entry)      |
-| generic | {kbd}`:`         | [`<enter-command>`](fn-enter-command)    |
-| generic | {kbd}`?`         | [`<help>`](fn-help)                      |
-| generic | {kbd}`q`         | [`<exit>`](fn-exit)                      |
-| editor  | {kbd}`<Backspace>` | [`<backspace>`](fn-backspace)            |
-| editor  | `\177`           | [`<backspace>`](fn-backspace)            |
-| index   | {kbd}`<Enter>`     | [`<display-message>`](fn-display-message) |
-| index   | {kbd}`<Return>`    | [`<display-message>`](fn-display-message) |
-| pager   | {kbd}`?`         | [`<help>`](fn-help)                      |
-| pager   | {kbd}`q`         | [`<exit>`](fn-exit)                      |
-| pager   | {kbd}`:`         | [`<enter-command>`](fn-enter-command)    |
+| Menu    | Key                       | Bound Function                              |
+|---------|---------------------------|---------------------------------------------|
+| generic | {kbd}`<Enter>`            | [`<activate-entry>`](fn-activate-entry)     |
+| generic | {kbd}`<Return>`           | [`<activate-entry>`](fn-activate-entry)     |
+| generic | {kbd}`:`                  | [`<run-command>`](fn-run-command)           |
+| generic | {kbd}`?`                  | [`<display-help>`](fn-display-help)         |
+| generic | {kbd}`q`                  | [`<exit>`](fn-exit)                         |
+| editor  | {kbd}`<delete-prev-char>` | [`<delete-prev-char>`](fn-delete-prev-char) |
+| editor  | `\177`                    | [`<delete-prev-char>`](fn-delete-prev-char) |
+| index   | {kbd}`<Enter>`            | [`<display-message>`](fn-display-message)   |
+| index   | {kbd}`<Return>`           | [`<display-message>`](fn-display-message)   |
+| pager   | {kbd}`?`                  | [`<display-help>`](fn-display-help)         |
+| pager   | {kbd}`q`                  | [`<exit>`](fn-exit)                         |
+| pager   | {kbd}`:`                  | [`<run-command>`](fn-run-command)           |
 
 A key binding can also be unbound by mapping it to the special function `<noop>`.
 It is, however, recommended to use [`:unbind`](cmd-unbind) instead.

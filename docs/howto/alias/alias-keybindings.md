@@ -12,7 +12,7 @@ keywords: alias, key bindings, bind, macro, create-alias, query, address book, s
 
 ## Bind the Alias Menu to a Key
 
-The [`<alias-dialog>`](fn-alias-dialog) function opens the full alias list.
+The [`<view-aliases>`](fn-view-aliases) function opens the full alias list.
 By default it may not have a binding in the index.
 
 1. Bind it to a convenient key:

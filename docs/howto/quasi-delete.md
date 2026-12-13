@@ -28,9 +28,9 @@ It forms a useful part of the notmuch plugin.
 
 ## Functions
 
-| Menus       | Default Key | Function         | Description                              |
-|-------------|-------------|------------------|------------------------------------------|
-| index,pager | (none)      | [`<quasi-delete>`](fn-quasi-delete) | Delete from NeoMutt, don't touch on disk |
+| Menus       | Default Key | Function                            | Description                              |
+|-------------|-------------|-------------------------------------|------------------------------------------|
+| index,pager | (none)      | [`<hide-message>`](fn-hide-message) | Delete from NeoMutt, don't touch on disk |
 
 ## neomuttrc
 

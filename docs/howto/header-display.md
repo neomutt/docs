@@ -140,14 +140,14 @@ unmy-header to cc
 
 NeoMutt provides four related functions for accessing the raw [RFC2822](https://www.rfc-editor.org/rfc/rfc2822.html) source of a message:
 
-| Function                     | Description                                                                                        |
-|------------------------------|----------------------------------------------------------------------------------------------------|
-| [`<view-raw-message>`](fn-view-raw-message)         | Open the raw message source in the pager (read-only).                                              |
-| [`<edit-raw-message>`](fn-edit-raw-message)         | Open the raw message in [`$editor`](cfg-editor); the edited result replaces the original in the mailbox.         |
-| [`<edit>`](fn-edit)                     | Alias for [`<edit-raw-message>`](fn-edit-raw-message) (retained for backwards compatibility).                             |
-| [`<edit-or-view-raw-message>`](fn-edit-or-view-raw-message) | Uses [`<edit-raw-message>`](fn-edit-raw-message) if the folder is writable, otherwise falls back to [`<view-raw-message>`](fn-view-raw-message). |
+| Function                                                      | Description                                                                                                                                               |
+|---------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [`<edit-raw-message-readonly>`](fn-edit-raw-message-readonly) | Open the raw message source in the pager (read-only).                                                                                                     |
+| [`<edit-raw-message>`](fn-edit-raw-message)                   | Open the raw message in [`$editor`](cfg-editor); the edited result replaces the original in the mailbox.                                                  |
+| [`<edit-raw-message>`](fn-edit-raw-message)                   | Alias for [`<edit-raw-message>`](fn-edit-raw-message) (retained for backwards compatibility).                                                             |
+| [`<edit-raw-message>`](fn-edit-raw-message)                   | Uses [`<edit-raw-message>`](fn-edit-raw-message) if the folder is writable, otherwise falls back to [`<edit-raw-message-readonly>`](fn-view-raw-message). |
 
 :::{note}
 [`<edit-raw-message>`](fn-edit-raw-message) modifies the message in place in the mailbox.
-Use [`<view-raw-message>`](fn-view-raw-message) if you only want to inspect the source without making changes.
+Use [`<edit-raw-message-readonly>`](fn-edit-raw-message-readonly) if you only want to inspect the source without making changes.
 :::

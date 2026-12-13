@@ -12,7 +12,7 @@ keywords: alias, search, find contact, alias menu, tab completion, filter, limit
 
 ## Search the Alias Menu
 
-1. Open the alias menu by pressing {kbd}`<Tab>` at an address prompt (with an empty field) or by using the [`<alias-dialog>`](fn-alias-dialog) function if bound.
+1. Open the alias menu by pressing {kbd}`<Tab>` at an address prompt (with an empty field) or by using the [`<view-aliases>`](fn-view-aliases) function if bound.
 2. Press {kbd}`/` to search.
 3. Type part of a name or email address.
 

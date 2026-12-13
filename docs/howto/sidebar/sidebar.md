@@ -65,16 +65,16 @@ indented beneath it).
 Sidebar adds the following functions to NeoMutt.
 By default, none of them are bound to keys.
 
-| Menus       | Function                   | Description                                          |
-|-------------|----------------------------|------------------------------------------------------|
-| index,pager | [`<sidebar-next>`](fn-sidebar-next)           | Move the highlight to next mailbox                   |
-| index,pager | [`<sidebar-next-new>`](fn-sidebar-next-new)       | Move the highlight to next mailbox with new mail     |
-| index,pager | [`<sidebar-open>`](fn-sidebar-open)           | Open highlighted mailbox                             |
-| index,pager | [`<sidebar-page-down>`](fn-sidebar-page-down)      | Scroll the Sidebar down 1 page                       |
-| index,pager | [`<sidebar-page-up>`](fn-sidebar-page-up)        | Scroll the Sidebar up 1 page                         |
-| index,pager | [`<sidebar-prev>`](fn-sidebar-prev)           | Move the highlight to previous mailbox               |
-| index,pager | [`<sidebar-prev-new>`](fn-sidebar-prev-new)       | Move the highlight to previous mailbox with new mail |
-| index,pager | [`<sidebar-toggle-visible>`](fn-sidebar-toggle-visible) | Make the Sidebar (in)visible                         |
+| Menus       | Function                                                                      | Description                                          |
+|-------------|-------------------------------------------------------------------------------|------------------------------------------------------|
+| index,pager | [`<sidebar-select-next-entry>`](fn-sidebar-select-next-entry)                 | Move the highlight to next mailbox                   |
+| index,pager | [`<sidebar-select-next-new-entry>`](fn-sidebar-select-next-new-entry)         | Move the highlight to next mailbox with new mail     |
+| index,pager | [`<sidebar-activate-entry>`](fn-sidebar-activate-entry)                       | Open highlighted mailbox                             |
+| index,pager | [`<sidebar-scroll-page-down>`](fn-sidebar-scroll-page-down)                   | Scroll the Sidebar down 1 page                       |
+| index,pager | [`<sidebar-scroll-page-up>`](fn-sidebar-scroll-page-up)                       | Scroll the Sidebar up 1 page                         |
+| index,pager | [`<sidebar-select-previous-entry>`](fn-sidebar-select-previous-entry)         | Move the highlight to previous mailbox               |
+| index,pager | [`<sidebar-select-previous-new-entry>`](fn-sidebar-select-previous-new-entry) | Move the highlight to previous mailbox with new mail |
+| index,pager | [`<sidebar-toggle-visible>`](fn-sidebar-toggle-visible)                       | Make the Sidebar (in)visible                         |
 
 ## Commands
 
