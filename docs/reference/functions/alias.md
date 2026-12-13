@@ -10,17 +10,19 @@ keywords: neomutt, functions, alias, menu, bindings, keys, address book, contact
 Browse and select from your saved email address aliases.
 You can sort, search, delete, and compose messages to your contacts.
 
-OpAlias OpGeneric
+[Alias Dialog](tour-alias)
+
+Generic: [Dialog](menu-generic-dialog) [Global](menu-generic-global) [Scrolling](menu-generic-scrolling) [Searching](menu-generic-searching) [Selection](menu-generic-selection) [Tagging](menu-generic-tagging)
 
 | Function                 | Default Keys   | Description                                             | Inherited From                      |
 |--------------------------|----------------|---------------------------------------------------------|-------------------------------------|
 | `<compose-message>`      | {kbd}`m`       | Compose a new mail message to the selected alias        |                                     |
 | `<delete-alias>`         | {kbd}`d`       | Mark the selected alias for deletion (executed on exit) |                                     |
-| `<undelete-alias>`       | {kbd}`u`       | Unmark the selected alias for deletion                  |                                     |
+| `<limit-entries>`        | {kbd}`l`       | Show only entries matching a pattern                    | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries-reverse>` | {kbd}`O`       | Sort entries in reverse order                           | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries>`         | {kbd}`o`       | Sort entries                                            | [{bdg-info}`generic`](menu-generic) |
 | `<tag-pattern>`          | {kbd}`T`       | Tag entries matching a pattern                          | [{bdg-info}`generic`](menu-generic) |
 | `<toggle-tag>`           | {kbd}`<Space>` | Tag/untag the selected entry                            | [{bdg-info}`generic`](menu-generic) |
+| `<undelete-alias>`       | {kbd}`u`       | Unmark the selected alias for deletion                  |                                     |
 | `<untag-pattern>`        | {kbd}`Ctrl-T`  | Untag entries matching a pattern                        | [{bdg-info}`generic`](menu-generic) |
-| `<limit-entries>`        | {kbd}`l`       | Show only entries matching a pattern                    | [{bdg-info}`generic`](menu-generic) |
-| `<sort-entries>`         | {kbd}`o`       | Sort entries                                            | [{bdg-info}`generic`](menu-generic) |
-| `<sort-entries-reverse>` | {kbd}`O`       | Sort entries in reverse order                           | [{bdg-info}`generic`](menu-generic) |
 

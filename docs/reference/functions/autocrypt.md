@@ -10,6 +10,8 @@ keywords: neomutt, functions, autocrypt, menu, bindings, keys, encryption, autom
 Manage your Autocrypt encryption accounts.
 You can create, delete, toggle, and set preferences for automatic email encryption keys.
 
+[Autocrypt Dialog](tour-autocrypt)
+
 Requires `autocrypt`
 
 | Function                  | Default Keys | Description                                                 |

@@ -14,6 +14,7 @@ movement) available in all menus except for **pager** and **editor**. Changing
 settings for this menu will affect the default bindings for all menus (except as
 noted).
 
+(menu-generic-dialog)=
 ## Dialog
 
 | Function | Default Keys | Description           |
@@ -21,6 +22,7 @@ noted).
 | `<exit>` |              | Exit a menu           |
 | `<quit>` | {kbd}`q`     | Save changes and quit |
 
+(menu-generic-entry)=
 ## Entry
 
 | Function        | Default Keys | Description                                |
@@ -28,6 +30,7 @@ noted).
 | `<pipe-entry>`  |              | Pipe the selected entry to a shell command |
 | `<print-entry>` |              | Print the selected entry                   |
 
+(menu-generic-global)=
 ## Global
 
 | Function              | Default Keys  | Description                                    |
@@ -42,6 +45,7 @@ noted).
 | `<show-version>`      | {kbd}`V`      | Show the NeoMutt version number and date       |
 | `<view-keycodes>`     |               | Show the keycodes for key presses              |
 
+(menu-generic-scrolling)=
 ## Scrolling
 
 | Function                       | Default Keys                                | Description                                    |
@@ -58,6 +62,7 @@ noted).
 | `<scroll-selection-to-middle>` |                                             | Scroll the selection to the middle of the page |
 | `<scroll-selection-to-top>`    |                                             | Scroll the selection to the top of the page    |
 
+(menu-generic-searching)=
 ## Searching
 
 | Function            | Default Keys | Description                                 |
@@ -67,6 +72,7 @@ noted).
 | `<search-next>`     | {kbd}`n`     | Search for next match                       |
 | `<search-previous>` |              | Search for next match in opposite direction |
 
+(menu-generic-selection)=
 ## Selection
 
 | Function                   | Default Keys                                          | Description                                |
@@ -81,17 +87,19 @@ noted).
 | `<select-page-top>`        | {kbd}`H`                                              | Select the entry at the top of the page    |
 | `<select-previous-entry>`  | {kbd}`<Up>`, {kbd}`k`                                 | Select the previous entry                  |
 
+(menu-generic-tagging)=
 ## Tagging
 
 | Function                  | Default Keys | Description                                                                                           |
 |---------------------------|--------------|-------------------------------------------------------------------------------------------------------|
-| `<apply-to-tagged>`       | {kbd}`;`     | Apply the next function to the tagged entries                                                         |
 | `<apply-to-tagged-begin>` |              | Apply the next function to the tagged entries or skip to `<apply-to-tagged-end>` if nothing is tagged |
 | `<apply-to-tagged-end>`   |              | End marker for `<apply-to-tagged-begin>`                                                              |
+| `<apply-to-tagged>`       | {kbd}`;`     | Apply the next function to the tagged entries                                                         |
 | `<tag-pattern>`           |              | Tag entries matching a pattern                                                                        |
 | `<toggle-tag>`            | {kbd}`t`     | Tag/untag the selected entry                                                                          |
 | `<untag-pattern>`         |              | Untag entries matching a pattern                                                                      |
 
+(menu-generic-tree)=
 ## Tree
 
 | Function                     | Default Keys | Description                         |
@@ -111,12 +119,13 @@ noted).
 | `<unfold-all-trees>`         |              | Expand all trees                    |
 | `<unfold-tree>`              |              | Expand the current tree             |
 
+(menu-generic-view)=
 ## View
 
 | Function                 | Default Keys | Description                             |
 |--------------------------|--------------|-----------------------------------------|
 | `<limit-entries>`        |              | Show only entries matching a pattern    |
 | `<show-limit>`           |              | Show the currently active limit pattern |
-| `<sort-entries>`         |              | Sort entries                            |
 | `<sort-entries-reverse>` |              | Sort entries in reverse order           |
+| `<sort-entries>`         |              | Sort entries                            |
 

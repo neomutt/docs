@@ -7,6 +7,8 @@ keywords: neomutt, functions, query, menu, bindings, keys, address book, externa
 (menu-query)=
 # Query Functions
 
+[Query Dialog](tour-query)
+
 Display results from an external address-book query.
 You can search for contacts, create aliases from the results, and compose messages to selected addresses.
 

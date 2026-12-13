@@ -10,6 +10,8 @@ keywords: neomutt, functions, browser, menu, bindings, keys, files, directories,
 Browse files on disk or mailboxes on a server.
 You can navigate directories, sort listings, subscribe to mailboxes, and select a mailbox to open.
 
+[Browser Dialog](tour-browser)
+
 | Function                       | Default Keys   | Description                                      | Inherited From                      |
 |--------------------------------|----------------|--------------------------------------------------|-------------------------------------|
 | `<create-mailbox>`             | {kbd}`C`       | Create a new mailbox (IMAP only)                 |                                     |
@@ -22,19 +24,19 @@ You can navigate directories, sort listings, subscribe to mailboxes, and select 
 | `<goto-parent>`                | {kbd}`p`       | Change the directory to the parent directory     |                                     |
 | `<goto-root>`                  |                | Change the directory to the root directory       |                                     |
 | `<goto-selected-directory>`    |                | Change the directory to the selected one         |                                     |
+| `<limit-entries>`              | {kbd}`m`       | Show only entries matching a pattern             | [{bdg-info}`generic`](menu-generic) |
 | `<nntp-mark-newsgroup-read>`   |                | Mark all articles in newsgroup as read           |                                     |
 | `<nntp-mark-newsgroup-unread>` |                | Mark all articles in newsgroup as unread         |                                     |
 | `<reload-active>`              |                | Load list of all newsgroups from NNTP server     |                                     |
 | `<rename-mailbox>`             | {kbd}`r`       | Rename the current mailbox (IMAP only)           |                                     |
 | `<show-full-path>`             | {kbd}`@`       | Show the absolute path of the current entry      |                                     |
-| `<subscribe>`                  | {kbd}`s`       | Subscribe to current mbox (IMAP/NNTP only)       |                                     |
+| `<show-mailboxes>`             | {kbd}`.`       | Show list of mailboxes with new mail             |                                     |
+| `<sort-entries-reverse>`       | {kbd}`O`       | Sort entries in reverse order                    | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries>`               | {kbd}`o`       | Sort entries                                     | [{bdg-info}`generic`](menu-generic) |
 | `<subscribe-pattern>`          |                | Subscribe to newsgroups matching a pattern       |                                     |
+| `<subscribe>`                  | {kbd}`s`       | Subscribe to current mbox (IMAP/NNTP only)       |                                     |
 | `<toggle-mailboxes>`           | {kbd}`<Tab>`   | Toggle whether to browse mailboxes or all files  |                                     |
 | `<toggle-subscribed>`          | {kbd}`T`       | Toggle view all/subscribed mailboxes (IMAP only) |                                     |
-| `<unsubscribe>`                | {kbd}`u`       | Unsubscribe from current mbox (IMAP/NNTP only)   |                                     |
 | `<unsubscribe-pattern>`        |                | Unsubscribe from newsgroups matching a pattern   |                                     |
-| `<limit-entries>`              | {kbd}`m`       | Show only entries matching a pattern             | [{bdg-info}`generic`](menu-generic) |
-| `<sort-entries>`               | {kbd}`o`       | Sort entries                                     | [{bdg-info}`generic`](menu-generic) |
-| `<sort-entries-reverse>`       | {kbd}`O`       | Sort entries in reverse order                    | [{bdg-info}`generic`](menu-generic) |
-| `<show-mailboxes>`             | {kbd}`.`       | Show list of mailboxes with new mail             |                                     |
+| `<unsubscribe>`                | {kbd}`u`       | Unsubscribe from current mbox (IMAP/NNTP only)   |                                     |
 

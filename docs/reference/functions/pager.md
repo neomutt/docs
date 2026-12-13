@@ -7,6 +7,8 @@ keywords: neomutt, functions, pager, menu, bindings, keys, reading email, messag
 (menu-pager)=
 # Pager Functions
 
+[Pager Dialog](tour-pager)
+
 The email reading view that displays a message's contents.
 You can scroll, search within the text, and perform many of the same actions as the index.
 

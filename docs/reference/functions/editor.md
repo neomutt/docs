@@ -35,12 +35,12 @@ It supports cursor movement, word editing, tab-completion and command history.
 
 | Function                          | Default Keys                      | Description                                            |
 |-----------------------------------|-----------------------------------|--------------------------------------------------------|
-| `<complete>`                      | {kbd}`<Tab>`                      | Auto-complete (general): aliases, mailboxes, files/dir |
 | `<complete-mailbox>`              | {kbd}`<Space>`                    | Auto-complete from mailboxes with new mail             |
 | `<complete-query>`                | {kbd}`Ctrl-T`                     | Auto-complete from alias query (external command)      |
+| `<complete>`                      | {kbd}`<Tab>`                      | Auto-complete (general): aliases, mailboxes, files/dir |
+| `<display-help>`                  | {kbd}`Alt-?`                      | Display the help screen                                |
 | `<history-search>`                | {kbd}`Ctrl-R`                     | View the history list                                  |
 | `<history-select-next-entry>`     | {kbd}`<Down>`, {kbd}`Ctrl-N`      | Select next newer entry in history list                |
 | `<history-select-previous-entry>` | {kbd}`<Up>`, {kbd}`Ctrl-P`        | Select next older entry in history list                |
 | `<redraw-screen>`                 | {kbd}`Ctrl-L`                     | Clear and redraw the screen                            |
-| `<display-help>`                  | {kbd}`Alt-?`                      | Display the help screen                                |
 

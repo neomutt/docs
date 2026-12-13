@@ -7,6 +7,8 @@ keywords: neomutt, functions, index, menu, bindings, keys, mail, message list, r
 (menu-index)=
 # Index Functions
 
+[Index Dialog](tour-index)
+
 The main screen showing the list of emails in a mailbox.
 You can read, reply, forward, delete, tag, sort, search, and manage messages.
 
@@ -80,8 +82,8 @@ Index-specific functions filter by thread or hide read messages.
 | `<limit-entries>`        | {kbd}`l`     | Show only entries matching a pattern                | [{bdg-info}`generic`](menu-generic) |
 | `<limit-thread>`         |              | Show only messages belonging to the current thread  |                                     |
 | `<show-limit>`           | {kbd}`Alt-l` | Show the currently active limit pattern             | [{bdg-info}`generic`](menu-generic) |
-| `<sort-entries>`         | {kbd}`o`     | Sort entries                                        | [{bdg-info}`generic`](menu-generic) |
 | `<sort-entries-reverse>` | {kbd}`O`     | Sort entries in reverse order                       | [{bdg-info}`generic`](menu-generic) |
+| `<sort-entries>`         | {kbd}`o`     | Sort entries                                        | [{bdg-info}`generic`](menu-generic) |
 | `<toggle-read-messages>` |              | Show/hide read messages (adjusts the limit pattern) |                                     |
 
 ## Tags, labels, and flags
@@ -91,8 +93,8 @@ These functions manage message tags, labels, and status flags.
 
 | Function                  | Default Keys  | Description                                                 | Inherited From                      |
 |---------------------------|---------------|-------------------------------------------------------------|-------------------------------------|
-| `<edit-tags>`             |               | Edit tags (IMAP and Notmuch only)                           |                                     |
 | `<edit-tags-then-hide>`   |               | Edit tags and then hide the message (IMAP and Notmuch only) |                                     |
+| `<edit-tags>`             |               | Edit tags (IMAP and Notmuch only)                           |                                     |
 | `<edit-x-label>`          | {kbd}`Y`      | Edit labels (the 'X-Label:' header)                         |                                     |
 | `<set-flag>`              | {kbd}`w`      | Set a message flag, e.g. important, new, replied            |                                     |
 | `<tag-pattern>`           | {kbd}`T`      | Tag entries matching a pattern                              | [{bdg-info}`generic`](menu-generic) |
@@ -108,11 +110,11 @@ The [generic](menu-generic) menu also provides the shared pipe and print actions
 
 | Function                      | Default Keys                                                          | Description                                            | Inherited From                      |
 |-------------------------------|-----------------------------------------------------------------------|--------------------------------------------------------|-------------------------------------|
-| `<display-message>`           | {kbd}`<Enter>`, {kbd}`<Return>`, {kbd}`<KeypadEnter>`, {kbd}`<Space>` | Display the current message                            |                                     |
 | `<display-message-headers>`   | {kbd}`h`                                                              | Display the current message and toggle ignored headers |                                     |
+| `<display-message>`           | {kbd}`<Enter>`, {kbd}`<Return>`, {kbd}`<KeypadEnter>`, {kbd}`<Space>` | Display the current message                            |                                     |
 | `<edit-content-type>`         | {kbd}`Ctrl-E`                                                         | Edit the 'Content-Type:' of the current attachment     |                                     |
-| `<edit-raw-message>`          | {kbd}`e`                                                              | Edit the raw message                                   |                                     |
 | `<edit-raw-message-readonly>` |                                                                       | Open the raw message read-only in an editor            |                                     |
+| `<edit-raw-message>`          | {kbd}`e`                                                              | Edit the raw message                                   |                                     |
 | `<pipe-entry>`                | {kbd}`\|`                                                             | Pipe the selected entry to a shell command             | [{bdg-info}`generic`](menu-generic) |
 | `<print-entry>`               | {kbd}`p`                                                              | Print the selected entry                               | [{bdg-info}`generic`](menu-generic) |
 | `<show-sender-address>`       | {kbd}`@`                                                              | Show the address of the sender                         |                                     |
@@ -124,12 +126,12 @@ Copy or move the current message, including decoded or decrypted variants.
 
 | Function                   | Default Keys | Description                                             |
 |----------------------------|--------------|---------------------------------------------------------|
-| `<copy-message>`           | {kbd}`C`     | Copy the message to a mailbox/file                      |
 | `<copy-message-decoded>`   | {kbd}`Alt-C` | Copy the decoded (text/plain) message to a mailbox/file |
 | `<copy-message-decrypted>` |              | Copy the decrypted message to a mailbox/file            |
-| `<move-message>`           | {kbd}`s`     | Move the message to a mailbox/file                      |
+| `<copy-message>`           | {kbd}`C`     | Copy the message to a mailbox/file                      |
 | `<move-message-decoded>`   | {kbd}`Alt-s` | Move the decoded (text/plain) message to a mailbox/file |
 | `<move-message-decrypted>` |              | Move the decrypted message to a mailbox/file            |
+| `<move-message>`           | {kbd}`s`     | Move the message to a mailbox/file                      |
 
 ## Message deletion and mailbox sync
 
@@ -180,12 +182,12 @@ Browse or switch mailboxes and newsgroups, inspect mailbox lists, and control IM
 
 | Function                           | Default Keys | Description                                  |
 |------------------------------------|--------------|----------------------------------------------|
-| `<browse-mailboxes>`               | {kbd}`y`     | Browse mailboxes                             |
 | `<browse-mailboxes-readonly>`      |              | Browse mailboxes in read only mode           |
-| `<change-folder>`                  | {kbd}`c`     | Open a different mailbox                     |
+| `<browse-mailboxes>`               | {kbd}`y`     | Browse mailboxes                             |
 | `<change-folder-readonly>`         | {kbd}`Alt-c` | Open a different mailbox in read only mode   |
-| `<change-newsgroup>`               | {kbd}`i`     | Open a different newsgroup                   |
+| `<change-folder>`                  | {kbd}`c`     | Open a different mailbox                     |
 | `<change-newsgroup-readonly>`      | {kbd}`Alt-i` | Open a different newsgroup in read only mode |
+| `<change-newsgroup>`               | {kbd}`i`     | Open a different newsgroup                   |
 | `<imap-fetch-mail>`                |              | Force retrieval of mail from IMAP server     |
 | `<imap-logout-all>`                |              | Logout from all IMAP servers                 |
 | `<nntp-get-message>`               |              | Get message with 'Message-ID:'               |
@@ -219,8 +221,8 @@ These functions are available with Notmuch and manage query-based virtual folder
 | Function                               | Default Keys | Description                                                | Notes              |
 |----------------------------------------|--------------|------------------------------------------------------------|--------------------|
 | `<fetch-entire-thread>`                |              | Read entire thread of the current message                  | Requires `notmuch` |
-| `<vfolder-create-from-query>`          |              | Generate a virtual folder from a query                     | Requires `notmuch` |
 | `<vfolder-create-from-query-readonly>` |              | Generate a read-only virtual folder from a query           | Requires `notmuch` |
+| `<vfolder-create-from-query>`          |              | Generate a virtual folder from a query                     | Requires `notmuch` |
 | `<vfolder-reset-window>`               |              | Reset the time window of the virtual folder to the present | Requires `notmuch` |
 | `<vfolder-shift-window-back>`          |              | Shift the time window of the virtual folder backwards      | Requires `notmuch` |
 | `<vfolder-shift-window-forward>`       |              | Shift the time window of the virtual folder forwards       | Requires `notmuch` |

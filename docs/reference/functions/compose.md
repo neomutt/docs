@@ -12,6 +12,8 @@ You can edit recipients, subject, and headers, attach files, configure encryptio
 
 OpCompose OpGeneric
 
+[Compose Dialog](tour-compose)
+
 ## Attach Functions
 
 | Function                           | Default Keys                                          | Description                                                                                   | Inherited From                      |
