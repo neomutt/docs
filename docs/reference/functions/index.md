@@ -18,7 +18,6 @@ Bindings can be changed with [`:bind`](cmd-bind).
 [{bdg-info}`autocrypt`](menu-autocrypt)
 [{bdg-info}`browser`](menu-browser)
 [{bdg-info}`compose`](menu-compose)
-[{bdg-info}`dialog`](menu-dialog)
 [{bdg-info}`editor`](menu-editor)
 [{bdg-info}`fuzzy`](menu-fuzzy)
 [{bdg-info}`generic`](menu-generic)
@@ -35,9 +34,9 @@ Bindings can be changed with [`:bind`](cmd-bind).
 
 (fn-activate-entry)=
 (fn-append-address-query)=
+(fn-apply-to-tagged)=
 (fn-apply-to-tagged-begin)=
 (fn-apply-to-tagged-end)=
-(fn-apply-to-tagged)=
 (fn-attach-file)=
 (fn-attach-message)=
 (fn-attach-new-mime)=
@@ -51,7 +50,6 @@ Bindings can be changed with [`:bind`](cmd-bind).
 | `<append-address-query>`  | [{bdg-info}`query`](menu-query)     | Append more contacts from an external address book                                                    |
 | `<apply-to-tagged-begin>` | [{bdg-info}`generic`](menu-generic) | Apply the next function to the tagged entries or skip to `<apply-to-tagged-end>` if nothing is tagged |
 | `<apply-to-tagged-end>`   | [{bdg-info}`generic`](menu-generic) | End marker for `<apply-to-tagged-begin>`                                                              |
-| `<tag-pattern>`           | [{bdg-info}`generic`](menu-generic) | Tag entries matching a pattern                                                                        |
 | `<apply-to-tagged>`       | [{bdg-info}`generic`](menu-generic) | Apply the next function to the tagged entries                                                         |
 | `<attach-file>`           | [{bdg-info}`attach`](menu-attach)   | Attach files to this message                                                                          |
 | `<attach-message>`        | [{bdg-info}`attach`](menu-attach)   | Attach messages to this message                                                                       |
@@ -627,6 +625,7 @@ Bindings can be changed with [`:bind`](cmd-bind).
 | `<subscribe>`                           | [{bdg-info}`browser`](menu-browser)                         | Subscribe to current mbox (IMAP/NNTP only)                    |
 | `<sync-mailbox>`                        | [{bdg-info}`index`](menu-index)                             | Commit pending changes to the mailbox, e.g. perform deletions |
 
+(fn-tag-pattern)=
 (fn-test-for-inline-pgp)=
 (fn-toggle-all-trees)=
 (fn-toggle-disposition)=
@@ -641,9 +640,9 @@ Bindings can be changed with [`:bind`](cmd-bind).
 (fn-toggle-recode)=
 (fn-toggle-search-highlighting)=
 (fn-toggle-subscribed)=
+(fn-toggle-tag)=
 (fn-toggle-tag-subtree)=
 (fn-toggle-tag-tree)=
-(fn-toggle-tag)=
 (fn-toggle-tree)=
 (fn-toggle-unlink)=
 (fn-transpose-chars)=
@@ -651,6 +650,7 @@ Bindings can be changed with [`:bind`](cmd-bind).
 
 | Function                       | Used By                                 | Description                                                                                   |
 |--------------------------------|-----------------------------------------|-----------------------------------------------------------------------------------------------|
+| `<tag-pattern>`                | [{bdg-info}`generic`](menu-generic)     | Tag entries matching a pattern                                                                |
 | `<test-for-inline-pgp>`        | [{bdg-info}`index`](menu-index)         | Check whether the email contains an inline PGP signature                                      |
 | `<toggle-all-trees>`           | [{bdg-info}`generic`](menu-generic)     | Collapse/expand all trees                                                                     |
 | `<toggle-disposition>`         | [{bdg-info}`attach`](menu-attach)       | Toggle the 'Content-Disposition:' of the current attachment between 'inline' and 'attachment' |
@@ -957,7 +957,6 @@ attach
 autocrypt
 browser
 compose
-dialog
 editor
 fuzzy
 generic
