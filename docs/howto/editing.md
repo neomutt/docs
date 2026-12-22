@@ -29,7 +29,7 @@ The key bindings follow Emacs conventions.
 | Key                              | Function                                            | Description                            |
 |----------------------------------|-----------------------------------------------------|----------------------------------------|
 | {kbd}`Ctrl-D` or {kbd}`<Delete>` | [`<delete-next-char>`](fn-delete-next-char)         | Delete the character under the cursor  |
-| {kbd}`<delete-prev-char>`        | [`<delete-prev-char>`](fn-delete-prev-char)         | Delete the character before the cursor |
+| {kbd}`<Backspace>`               | [`<delete-prev-char>`](fn-delete-prev-char)         | Delete the character before the cursor |
 | {kbd}`Ctrl-K`                    | [`<delete-to-line-end>`](fn-delete-to-line-end)     | Delete to the end of the line          |
 | {kbd}`Ctrl-U`                    | [`<delete-to-line-start>`](fn-delete-to-line-start) | Delete the entire line                 |
 | {kbd}`Ctrl-W`                    | [`<delete-prev-word>`](fn-delete-prev-word)         | Delete the word before the cursor      |
@@ -93,7 +93,7 @@ Entries starting with a space are silently ignored — useful in macros to avoid
 ## Remapping Editor Keys
 
 Use the [`:bind`](cmd-bind) command with the `editor` map to remap any function.
-For example, to make {kbd}`<Delete>` behave like {kbd}`<delete-prev-char>` (deleting the character *before* the cursor instead of *under* it):
+For example, to make {kbd}`<Delete>` behave like {kbd}`<Backspace>` (deleting the character *before* the cursor instead of *under* it):
 
 ```neomuttrc
 bind editor <delete> backspace

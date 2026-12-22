@@ -4,6 +4,7 @@ description: Assign functions to keys, unbind defaults, handle key sequences, an
 keywords: bind, unbind, key bindings, keyboard, maps, menus, noop, key sequence, generic, index, pager, compose, attach, editor, browser, symbolic key names, what-key, terminal, stty, enter, return
 ---
 
+(howto-key-bindings)=
 # Customise Key Bindings
 
 ## Syntax
@@ -27,20 +28,24 @@ bind map [,map ...] key function
 Multiple maps may be specified by separating them with commas (no additional whitespace is allowed).
 The currently defined maps are:
 
-| Map        | Description                                                                                                                                         |
-|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| `generic`  | Fallback for all other menus except pager and editor. If a key is not defined in another menu, NeoMutt will look for a binding to use in this menu. |
-| `alias`    | The alias menu is the list of your personal aliases as defined in your `.neomuttrc`.                                                                |
-| `attach`   | The attachment menu is used to access the attachments on received messages.                                                                         |
-| `browser`  | Used for both browsing the local directory structure, and for listing all of your incoming mailboxes.                                               |
-| `editor`   | Used to allow the user to enter a single line of text, such as the *To* or *Subject* prompts in the `compose` menu.                                 |
-| `index`    | The list of messages contained in a mailbox.                                                                                                        |
-| `compose`  | The screen used when sending a new message.                                                                                                         |
-| `pager`    | The mode used to display message/attachment data, and help listings.                                                                                |
-| `pgp`      | Used to select the OpenPGP keys used to encrypt outgoing messages.                                                                                  |
-| `smime`    | Used to select the OpenSSL certificates used to encrypt outgoing messages.                                                                          |
-| `postpone` | Similar to the index menu, except used when recalling a postponed message.                                                                          |
-| `query`    | The browser for results returned by [`$query_command`](cfg-query-command).                                                                                               |
+| Map         | Description                                                                                                                                                                  |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `generic`   | Shared bindings for common actions such as help, quit, searching, and scrolling. This is a base map, not a screen of its own; only menus that include it use these bindings. |
+| `alias`     | Select recipients from your personal aliases, which map short names to email addresses.                                                                                      |
+| `attach`    | Browse and act on attachments in received messages.                                                                                                                          |
+| `autocrypt` | Manage Autocrypt accounts, including creating, deleting, enabling, and setting encryption preference.                                                                        |
+| `browser`   | Browse local directories and mailboxes.                                                                                                                                      |
+| `compose`   | Review and edit a message being prepared for sending.                                                                                                                        |
+| `editor`    | Enter or edit a single line of text, such as a recipient or subject.                                                                                                         |
+| `fuzzy`     | Navigate the results in a fuzzy-search selection window.                                                                                                                     |
+| `index`     | Browse and act on the messages in the current mailbox.                                                                                                                       |
+| `list`      | Choose an action advertised by a mailing list, such as subscribe, post, or view its archives.                                                                                |
+| `pager`     | View message or attachment content, and browse help listings.                                                                                                                |
+| `pgp`       | Select OpenPGP keys for encrypting outgoing messages.                                                                                                                        |
+| `postpone`  | Select a postponed message to resume composing.                                                                                                                              |
+| `query`     | Browse results returned by `$query_command`.                                                                                                                                 |
+| `sidebar`   | Navigate and search the mailbox list in the sidebar.                                                                                                                         |
+| `smime`     | Select certificates for encrypting outgoing messages with S/MIME.                                                                                                            |
 
 ### Specifying Keys
 
@@ -67,7 +72,7 @@ You can also use the form {kbd}`<177>`, which allows octal numbers with an arbit
 | {kbd}`<Right>`       | right arrow                 |
 | {kbd}`<PageUp>`      | Page Up                     |
 | {kbd}`<PageDown>`    | Page Down                   |
-| {kbd}`<delete-prev-char>`   | Backspace                   |
+| {kbd}`<Backspace>`   | Backspace                   |
 | {kbd}`<Delete>`      | Delete                      |
 | {kbd}`<Insert>`      | Insert                      |
 | {kbd}`<Enter>`       | Enter                       |
@@ -119,20 +124,15 @@ To prevent NeoMutt from becoming unusable some fallback key bindings are added a
 
 ### Fallback Key Bindings
 
-| Menu    | Key                       | Bound Function                              |
-|---------|---------------------------|---------------------------------------------|
-| generic | {kbd}`<Enter>`            | [`<activate-entry>`](fn-activate-entry)     |
-| generic | {kbd}`<Return>`           | [`<activate-entry>`](fn-activate-entry)     |
-| generic | {kbd}`:`                  | [`<run-command>`](fn-run-command)           |
-| generic | {kbd}`?`                  | [`<display-help>`](fn-display-help)         |
-| generic | {kbd}`q`                  | [`<exit>`](fn-exit)                         |
-| editor  | {kbd}`<delete-prev-char>` | [`<delete-prev-char>`](fn-delete-prev-char) |
-| editor  | `\177`                    | [`<delete-prev-char>`](fn-delete-prev-char) |
-| index   | {kbd}`<Enter>`            | [`<display-message>`](fn-display-message)   |
-| index   | {kbd}`<Return>`           | [`<display-message>`](fn-display-message)   |
-| pager   | {kbd}`?`                  | [`<display-help>`](fn-display-help)         |
-| pager   | {kbd}`q`                  | [`<exit>`](fn-exit)                         |
-| pager   | {kbd}`:`                  | [`<run-command>`](fn-run-command)           |
+| Menu    | Key                | Bound Function                              |
+|---------|--------------------|---------------------------------------------|
+| generic | {kbd}`<Enter>`     | [`<activate-entry>`](fn-activate-entry)     |
+| generic | {kbd}`<Return>`    | [`<activate-entry>`](fn-activate-entry)     |
+| generic | {kbd}`:`           | [`<run-command>`](fn-run-command)           |
+| generic | {kbd}`?`           | [`<display-help>`](fn-display-help)         |
+| generic | {kbd}`q`           | [`<exit>`](fn-exit)                         |
+| editor  | {kbd}`<Backspace>` | [`<delete-prev-char>`](fn-delete-prev-char) |
+| editor  | `\177`             | [`<delete-prev-char>`](fn-delete-prev-char) |
 
 A key binding can also be unbound by mapping it to the special function `<noop>`.
 It is, however, recommended to use [`:unbind`](cmd-unbind) instead.
