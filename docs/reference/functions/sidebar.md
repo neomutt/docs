@@ -7,12 +7,10 @@ keywords: neomutt, functions, sidebar, menu, bindings, keys, folder list, naviga
 (menu-sidebar)=
 # Sidebar Functions
 
-[Sidebar Dialog](tour-sidebar)
+The `sidebar` menu controls the [Sidebar Panel](tour-sidebar).
 
 Navigate the sidebar panel that lists your mailboxes.
 You can move between mailboxes, open them, and toggle the sidebar's visibility.
-
-OpSidebar OpEditor
 
 | Function                               | Default Keys | Description                                                    |
 |----------------------------------------|--------------|----------------------------------------------------------------|
@@ -40,4 +38,15 @@ OpSidebar OpEditor
 | `<sidebar-select-previous-entry>`      |              | Highlight the previous mailbox                                 |
 | `<sidebar-select-previous-new-entry>`  |              | Highlight the previous mailbox with new mail                   |
 | `<sidebar-toggle-visible>`             |              | Show/hide the sidebar                                          |
+
+**Example**:
+
+```neomuttrc
+bind sidebar <End> sidebar-scroll-end
+```
+
+:::{seealso}
+- {ref}`tour-sidebar`
+- {ref}`howto-key-bindings`
+:::
 

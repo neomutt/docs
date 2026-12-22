@@ -7,31 +7,62 @@ keywords: neomutt, functions, generic, menu, bindings, keys, scrolling, searchin
 (menu-generic)=
 # Generic Functions
 
-Not a menu itself, but provides common functions — such as scrolling, searching, and tagging — that are inherited by all other menus (except pager and editor).
+The `generic` menu is special.
+It's a base menu for all the Dialogs.
+It is not used by the `editor` or `fuzzy` menus.
 
-The **generic** menu is not a real menu, but specifies common functions (such as
-movement) available in all menus except for **pager** and **editor**. Changing
-settings for this menu will affect the default bindings for all menus (except as
-noted).
+A keybinding created in `generic` will be available in all Dialogs.
+However, any keybindings in a **specific** menu will take priority.
+
+**Example**:
+
+```neomuttrc
+bind generic j select-first-entry
+bind index   j select-next-new-entry
+```
+
+The config order doesn't matter.<br>
+Pressing {kbd}`j` in the Index Dialog will call `<select-next-new-entry>`.<br>
+However, {kbd}`j` in the Alias Dialog will call `<select-first-entry>`.
+
+The functions are grouped for clarity.
 
 (menu-generic-dialog)=
 ## Dialog
+
+Functions for leaving a Dialog.
 
 | Function | Default Keys | Description           |
 |----------|--------------|-----------------------|
 | `<exit>` |              | Exit a menu           |
 | `<quit>` | {kbd}`q`     | Save changes and quit |
 
+**Example**:
+
+```neomuttrc
+bind generic q quit
+```
+
 (menu-generic-entry)=
 ## Entry
+
+Common actions.
 
 | Function        | Default Keys | Description                                |
 |-----------------|--------------|--------------------------------------------|
 | `<pipe-entry>`  |              | Pipe the selected entry to a shell command |
 | `<print-entry>` |              | Print the selected entry                   |
 
+**Example**:
+
+```neomuttrc
+bind generic p pipe-entry
+```
+
 (menu-generic-global)=
 ## Global
+
+These functions are available to every Dialog but act on NeoMutt.
 
 | Function              | Default Keys  | Description                                    |
 |-----------------------|---------------|------------------------------------------------|
@@ -45,8 +76,16 @@ noted).
 | `<show-version>`      | {kbd}`V`      | Show the NeoMutt version number and date       |
 | `<view-keycodes>`     |               | Show the keycodes for key presses              |
 
+**Example**:
+
+```neomuttrc
+bind generic ? display-help
+```
+
 (menu-generic-scrolling)=
 ## Scrolling
+
+Move the view, e.g. Page Down.
 
 | Function                       | Default Keys                                | Description                                    |
 |--------------------------------|---------------------------------------------|------------------------------------------------|
@@ -62,8 +101,20 @@ noted).
 | `<scroll-selection-to-middle>` |                                             | Scroll the selection to the middle of the page |
 | `<scroll-selection-to-top>`    |                                             | Scroll the selection to the top of the page    |
 
+:::{note}
+Moving the view may cause the selection to change
+:::
+
+**Example**:
+
+```neomuttrc
+bind generic ] scroll-half-down
+```
+
 (menu-generic-searching)=
 ## Searching
+
+Search the text or list items
 
 | Function            | Default Keys | Description                                 |
 |---------------------|--------------|---------------------------------------------|
@@ -72,8 +123,16 @@ noted).
 | `<search-next>`     | {kbd}`n`     | Search for next match                       |
 | `<search-previous>` |              | Search for next match in opposite direction |
 
+**Example**:
+
+```neomuttrc
+bind generic / search-forward
+```
+
 (menu-generic-selection)=
 ## Selection
+
+Change the selection, e.g. Select First Entry
 
 | Function                   | Default Keys                                          | Description                                |
 |----------------------------|-------------------------------------------------------|--------------------------------------------|
@@ -87,8 +146,20 @@ noted).
 | `<select-page-top>`        | {kbd}`H`                                              | Select the entry at the top of the page    |
 | `<select-previous-entry>`  | {kbd}`<Up>`, {kbd}`k`                                 | Select the previous entry                  |
 
+:::{note}
+Changing the selection may change the view
+:::
+
+**Example**:
+
+```neomuttrc
+bind generic L select-page-bottom
+```
+
 (menu-generic-tagging)=
 ## Tagging
+
+Select multiple items in a list to work on
 
 | Function                  | Default Keys | Description                                                                                           |
 |---------------------------|--------------|-------------------------------------------------------------------------------------------------------|
@@ -99,8 +170,16 @@ noted).
 | `<toggle-tag>`            | {kbd}`t`     | Tag/untag the selected entry                                                                          |
 | `<untag-pattern>`         |              | Untag entries matching a pattern                                                                      |
 
+**Example**:
+
+```neomuttrc
+bind generic t toggle-tag
+```
+
 (menu-generic-tree)=
 ## Tree
+
+Select or manipulate the items in a tree list
 
 | Function                     | Default Keys | Description                         |
 |------------------------------|--------------|-------------------------------------|
@@ -119,8 +198,16 @@ noted).
 | `<unfold-all-trees>`         |              | Expand all trees                    |
 | `<unfold-tree>`              |              | Expand the current tree             |
 
+**Example**:
+
+```neomuttrc
+bind generic F fold-all-trees
+```
+
 (menu-generic-view)=
 ## View
+
+Manipulate the view, e.g. Limit the visible entries
 
 | Function                 | Default Keys | Description                             |
 |--------------------------|--------------|-----------------------------------------|
@@ -128,4 +215,10 @@ noted).
 | `<show-limit>`           |              | Show the currently active limit pattern |
 | `<sort-entries-reverse>` |              | Sort entries in reverse order           |
 | `<sort-entries>`         |              | Sort entries                            |
+
+**Example**:
+
+```neomuttrc
+bind generic l limit-entries
+```
 

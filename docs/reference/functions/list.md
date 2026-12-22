@@ -7,9 +7,7 @@ keywords: neomutt, functions, XXX
 (menu-list)=
 # List Functions
 
-XXX
-
-OpList OpGeneric
+The `list` menu controls the Mailing List Dialog.
 
 | Function             | Default Keys | Description                       |
 |----------------------|--------------|-----------------------------------|
@@ -19,4 +17,15 @@ OpList OpGeneric
 | `<list-post>`        | {kbd}`p`     | Post to the mailing list          |
 | `<list-subscribe>`   | {kbd}`s`     | Subscribe to the mailing list     |
 | `<list-unsubscribe>` | {kbd}`u`     | Unsubscribe from the mailing list |
+
+**Example**:
+
+```neomuttrc
+bind alias a list-archive
+```
+
+:::{seealso}
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging)
+- {ref}`howto-key-bindings`
+:::
 

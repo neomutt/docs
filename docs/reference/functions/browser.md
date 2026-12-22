@@ -7,13 +7,12 @@ keywords: neomutt, functions, browser, menu, bindings, keys, files, directories,
 (menu-browser)=
 # Browser Functions
 
-Browse files on disk or mailboxes on a server.
-You can navigate directories, sort listings, subscribe to mailboxes, and select a mailbox to open.
-
-[Browser Dialog](tour-browser)
+The `browser` menu controls the [Browser Dialog](tour-browser) (Mailbox / Directory viewer).
+It also inherits lots of functions from the `generic` menu.
 
 | Function                       | Default Keys   | Description                                      | Inherited From                      |
 |--------------------------------|----------------|--------------------------------------------------|-------------------------------------|
+| `<choose-entry>`               |                | Choose the currently selected entry              |                                     |
 | `<create-mailbox>`             | {kbd}`C`       | Create a new mailbox (IMAP only)                 |                                     |
 | `<delete-mailbox>`             | {kbd}`d`       | Delete the current mailbox (IMAP only)           |                                     |
 | `<display-file>`               | {kbd}`<Space>` | Display the current file                         |                                     |
@@ -39,4 +38,16 @@ You can navigate directories, sort listings, subscribe to mailboxes, and select 
 | `<toggle-subscribed>`          | {kbd}`T`       | Toggle view all/subscribed mailboxes (IMAP only) |                                     |
 | `<unsubscribe-pattern>`        |                | Unsubscribe from newsgroups matching a pattern   |                                     |
 | `<unsubscribe>`                | {kbd}`u`       | Unsubscribe from current mbox (IMAP/NNTP only)   |                                     |
+
+**Example**:
+
+```neomuttrc
+bind browser p goto-parent
+```
+
+:::{seealso}
+- {ref}`tour-browser`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging, View)
+- {ref}`howto-key-bindings`
+:::
 

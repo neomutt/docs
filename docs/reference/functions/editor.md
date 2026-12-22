@@ -7,8 +7,10 @@ keywords: neomutt, functions, editor, menu, bindings, keys, text input, command 
 (menu-editor)=
 # Editor Functions
 
-The text input line where you type responses to prompts.
-It supports cursor movement, word editing, tab-completion and command history.
+The `editor` menu controls text entry in the [Message Window](tour-message).
+
+The editor functions can navigate through or manipulate characters or words.
+Each has a standard NeoMutt name, in the first column, and a Readline name, in the last column, for compatibility.
 
 | Function                 | Default Keys                      | Description                                            | Readline Compatibility |
 |--------------------------|-----------------------------------|--------------------------------------------------------|------------------------|
@@ -33,6 +35,8 @@ It supports cursor movement, word editing, tab-completion and command history.
 
 ## Misc Functions
 
+Beyond text entry, the editor also supports auto-completion and has a history.
+
 | Function                          | Default Keys                      | Description                                            |
 |-----------------------------------|-----------------------------------|--------------------------------------------------------|
 | `<complete-mailbox>`              | {kbd}`<Space>`                    | Auto-complete from mailboxes with new mail             |
@@ -43,4 +47,16 @@ It supports cursor movement, word editing, tab-completion and command history.
 | `<history-select-next-entry>`     | {kbd}`<Down>`, {kbd}`Ctrl-N`      | Select next newer entry in history list                |
 | `<history-select-previous-entry>` | {kbd}`<Up>`, {kbd}`Ctrl-P`        | Select next older entry in history list                |
 | `<redraw-screen>`                 | {kbd}`Ctrl-L`                     | Clear and redraw the screen                            |
+
+**Example**:
+
+```neomuttrc
+bind editor <Down> history-select-next-entry
+```
+
+:::{seealso}
+- {ref}`tour-alias`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging, View)
+- {ref}`howto-key-bindings`
+:::
 

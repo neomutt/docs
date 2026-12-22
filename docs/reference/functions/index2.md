@@ -7,14 +7,13 @@ keywords: neomutt, functions, index, menu, bindings, keys, mail, message list, r
 (menu-index)=
 # Index Functions
 
-[Index Dialog](tour-index)
+The `index` menu controls the [Index Dialog](tour-index).
 
 The main screen showing the list of emails in a mailbox.
 You can read, reply, forward, delete, tag, sort, search, and manage messages.
 
-Functions are grouped by purpose below. Where needed, a Notes column marks
-entries inherited from the [{bdg-info}`generic`](menu-generic) menu and
-optional `notmuch` / `autocrypt` features.
+Functions are grouped by purpose below.
+Where needed, a Notes column marks entries inherited from the [{bdg-info}`generic`](menu-generic) menu and optional `notmuch` / `autocrypt` features.
 
 The Index menu combines its own functions with 'generic' menu functions that have default keys.
 The 'sidebar' menu currently has no default key bindings, so it contributes no rows here.
@@ -30,6 +29,12 @@ The other entries expose diagnostics and passphrase controls.
 | `<exit>`              | {kbd}`x`      | Exit a menu                    | [{bdg-info}`generic`](menu-generic) |
 | `<forget-passphrase>` | {kbd}`Ctrl-F` | Wipe passphrases from memory   | [{bdg-info}`generic`](menu-generic) |
 | `<quit>`              | {kbd}`q`      | Save changes and quit          | [{bdg-info}`generic`](menu-generic) |
+
+**Example**:
+
+```neomuttrc
+bind index x exit
+```
 
 ## Entry navigation
 
@@ -48,6 +53,12 @@ Index functions move among messages by new, unread, or undeleted status.
 | `<select-previous-new-or-unread-entry>` | {kbd}`Alt-<Tab>`        | Select the previous new or unread message |                                     |
 | `<select-previous-undeleted-entry>`     | {kbd}`<Up>`, {kbd}`k`   | Select the previous undeleted message     |                                     |
 | `<select-previous-unread-entry>`        |                         | Select the previous unread message        |                                     |
+
+**Example**:
+
+```neomuttrc
+bind index J select-next-entry
+```
 
 ## Thread navigation and structure
 
@@ -72,6 +83,12 @@ Index and NNTP functions operate on message-thread structure and read state.
 | `<toggle-tag-tree>`          | {kbd}`Alt-t`  | Tag/untag the current tree                               | [{bdg-info}`generic`](menu-generic) |
 | `<toggle-tree>`              | {kbd}`Alt-v`  | Collapse/expand the current tree                         | [{bdg-info}`generic`](menu-generic) |
 
+**Example**:
+
+```neomuttrc
+bind index P select-tree-parent-entry
+```
+
 ## Filtering and sorting
 
 The [generic](menu-generic) menu provides the shared limit and sort functions.
@@ -85,6 +102,12 @@ Index-specific functions filter by thread or hide read messages.
 | `<sort-entries-reverse>` | {kbd}`O`     | Sort entries in reverse order                       | [{bdg-info}`generic`](menu-generic) |
 | `<sort-entries>`         | {kbd}`o`     | Sort entries                                        | [{bdg-info}`generic`](menu-generic) |
 | `<toggle-read-messages>` |              | Show/hide read messages (adjusts the limit pattern) |                                     |
+
+**Example**:
+
+```neomuttrc
+bind index l limit-entries
+```
 
 ## Tags, labels, and flags
 
@@ -103,6 +126,12 @@ These functions manage message tags, labels, and status flags.
 | `<unset-flag>`            | {kbd}`W`      | Unset a message flag, e.g. important, new, replied          |                                     |
 | `<untag-pattern>`         | {kbd}`Ctrl-T` | Untag entries matching a pattern                            | [{bdg-info}`generic`](menu-generic) |
 
+**Example**:
+
+```neomuttrc
+bind index N toggle-new-flag
+```
+
 ## Message content and attachments
 
 These functions display or inspect message content;
@@ -120,6 +149,12 @@ The [generic](menu-generic) menu also provides the shared pipe and print actions
 | `<show-sender-address>`       | {kbd}`@`                                                              | Show the address of the sender                         |                                     |
 | `<view-attachments>`          | {kbd}`v`                                                              | List the attachments of the current message            |                                     |
 
+**Example**:
+
+```neomuttrc
+bind index h display-message-headers
+```
+
 ## Copying and moving messages
 
 Copy or move the current message, including decoded or decrypted variants.
@@ -132,6 +167,12 @@ Copy or move the current message, including decoded or decrypted variants.
 | `<move-message-decoded>`   | {kbd}`Alt-s` | Move the decoded (text/plain) message to a mailbox/file |
 | `<move-message-decrypted>` |              | Move the decrypted message to a mailbox/file            |
 | `<move-message>`           | {kbd}`s`     | Move the message to a mailbox/file                      |
+
+**Example**:
+
+```neomuttrc
+bind index m move-message
+```
 
 ## Message deletion and mailbox sync
 
@@ -153,6 +194,12 @@ Mark messages for deletion or hiding, reverse those marks, or commit pending mai
 | `<undelete-pattern>`   | {kbd}`U`      | Unmark non-hidden messages matching a pattern for deletion                                                      |
 | `<undelete-subthread>` | {kbd}`Alt-u`  | Unmark all messages in the current subthread for deletion                                                       |
 | `<undelete-thread>`    | {kbd}`Ctrl-U` | Unmark all messages in the current thread for deletion                                                          |
+
+**Example**:
+
+```neomuttrc
+bind index d delete-message
+```
 
 ## Composing and responding
 
@@ -176,6 +223,12 @@ Compose, recall, resend, or respond to messages and newsgroup posts.
 | `<resend-message>`        | {kbd}`Alt-e` | Use the current message as a template for a new one |
 | `<send-pgp-key>`          | {kbd}`Alt-k` | Mail a PGP public key                               |
 
+**Example**:
+
+```neomuttrc
+bind index f forward-message
+```
+
 ## Mailboxes and protocol operations
 
 Browse or switch mailboxes and newsgroups, inspect mailbox lists, and control IMAP, POP, or NNTP retrieval.
@@ -198,6 +251,12 @@ Browse or switch mailboxes and newsgroups, inspect mailbox lists, and control IM
 | `<show-mailboxes>`                 | {kbd}`.`     | Show list of mailboxes with new mail         |
 | `<toggle-mailbox-readonly>`        | {kbd}`%`     | Toggle whether the mailbox will be rewritten |
 
+**Example**:
+
+```neomuttrc
+bind index c change-folder
+```
+
 ## Contacts, mailing lists, and cryptography
 
 Look up or manage contacts and mailing-list actions, and inspect or extract cryptographic keys.
@@ -214,6 +273,12 @@ Look up or manage contacts and mailing-list actions, and inspect or extract cryp
 | `<view-autocrypt-accounts>` | {kbd}`A`      | Manage Autocrypt accounts                                            |                      |
 | `<view-list-actions>`       | {kbd}`Alt-L`  | Perform a mailing list action                                        |                      |
 
+**Example**:
+
+```neomuttrc
+bind index Q view-address-query
+```
+
 ## Notmuch virtual folders
 
 These functions are available with Notmuch and manage query-based virtual folders and their time windows.
@@ -226,4 +291,17 @@ These functions are available with Notmuch and manage query-based virtual folder
 | `<vfolder-reset-window>`               |              | Reset the time window of the virtual folder to the present | Requires `notmuch` |
 | `<vfolder-shift-window-back>`          |              | Shift the time window of the virtual folder backwards      | Requires `notmuch` |
 | `<vfolder-shift-window-forward>`       |              | Shift the time window of the virtual folder forwards       | Requires `notmuch` |
+
+**Example**:
+
+```neomuttrc
+bind index <PageUp> vfolder-shift-window-back
+```
+
+:::{seealso}
+- {ref}`tour-index`
+- {ref}`menu-generic` (Dialog, Entry, Global, Scrolling, Searching, Selection, Tagging, Tree, View)
+- {ref}`howto-key-bindings`
+- {ref}`exp-build-time-features`
+:::
 

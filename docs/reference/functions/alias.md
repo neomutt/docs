@@ -7,12 +7,8 @@ keywords: neomutt, functions, alias, menu, bindings, keys, address book, contact
 (menu-alias)=
 # Alias Functions
 
-Browse and select from your saved email address aliases.
-You can sort, search, delete, and compose messages to your contacts.
-
-[Alias Dialog](tour-alias)
-
-Generic: [Dialog](menu-generic-dialog) [Global](menu-generic-global) [Scrolling](menu-generic-scrolling) [Searching](menu-generic-searching) [Selection](menu-generic-selection) [Tagging](menu-generic-tagging)
+The `alias` menu controls the [Alias Dialog](tour-alias) (Address Book).
+It has just three functions of its own and inherits the rest from the `generic` menu.
 
 | Function                 | Default Keys   | Description                                             | Inherited From                      |
 |--------------------------|----------------|---------------------------------------------------------|-------------------------------------|
@@ -25,4 +21,16 @@ Generic: [Dialog](menu-generic-dialog) [Global](menu-generic-global) [Scrolling]
 | `<toggle-tag>`           | {kbd}`<Space>` | Tag/untag the selected entry                            | [{bdg-info}`generic`](menu-generic) |
 | `<undelete-alias>`       | {kbd}`u`       | Unmark the selected alias for deletion                  |                                     |
 | `<untag-pattern>`        | {kbd}`Ctrl-T`  | Untag entries matching a pattern                        | [{bdg-info}`generic`](menu-generic) |
+
+**Example**:
+
+```neomuttrc
+bind alias l limit-entries
+```
+
+:::{seealso}
+- {ref}`tour-alias`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging, View)
+- {ref}`howto-key-bindings`
+:::
 

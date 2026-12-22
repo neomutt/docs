@@ -7,14 +7,23 @@ keywords: neomutt, functions, compose, menu, bindings, keys, writing email, mess
 (menu-compose)=
 # Compose Functions
 
-Prepare an email before sending it.
-You can edit recipients, subject, and headers, attach files, configure encryption, and send or postpone the message.
+The `compose` menu controls the [Compose Dialog](tour-compose).
 
-OpCompose OpGeneric
+Compose has three main panels.
+- Message Envelope (`To:` address, `Subject: `, etc)
+- Attachment List
+- Mail Preview Area
 
-[Compose Dialog](tour-compose)
+The key bindings are divided up.
+One table for each panel, plus one table for the email functions.
 
 ## Attach Functions
+
+Add/remove/rearrange email attachments
+
+:::{seealso}
+{ref}`menu-generic` (Entry, Scrolling, Searching, Selection, Tagging, Tree)
+:::
 
 | Function                           | Default Keys                                          | Description                                                                                   | Inherited From                      |
 |------------------------------------|-------------------------------------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------|
@@ -54,6 +63,12 @@ OpCompose OpGeneric
 
 ## Compose Functions
 
+Check the spelling, send the email and other general email functions
+
+:::{seealso}
+- {ref}`menu-generic` (Dialog, Global)
+:::
+
 | Function                    | Default Keys  | Description                                             | Inherited From                      |
 |-----------------------------|---------------|---------------------------------------------------------|-------------------------------------|
 | `<check-spelling>`          | {kbd}`i`      | Check the spelling of the message                       |                                     |
@@ -68,6 +83,8 @@ OpCompose OpGeneric
 | `<send-message>`            | {kbd}`y`      | Send this message                                       |                                     |
 
 ## Envelope Functions
+
+Change the addresses, subject, encryption settings
 
 | Function                   | Default Keys | Description                                             | Inherited From |
 |----------------------------|--------------|---------------------------------------------------------|----------------|
@@ -87,6 +104,8 @@ OpCompose OpGeneric
 
 ## Preview Functions
 
+Scroll through the email preview
+
 | Function                     | Default Keys      | Description                            | Inherited From |
 |------------------------------|-------------------|----------------------------------------|----------------|
 | `<preview-scroll-end>`       |                   | Scroll to the bottom in the preview    |                |
@@ -97,4 +116,20 @@ OpCompose OpGeneric
 | `<preview-scroll-line-up>`   |                   | Scroll up one line in the preview      |                |
 | `<preview-scroll-page-down>` | {kbd}`<PageDown>` | Scroll down one page in the preview    |                |
 | `<preview-scroll-page-up>`   | {kbd}`<PageUp>`   | Scroll up one page in the preview      |                |
+
+
+**Examples**:
+
+```neomuttrc
+bind compose a          attach-file
+bind compose i          check-spelling
+bind compose c          edit-cc
+bind compose <PageDown> preview-scroll-page-down
+```
+
+:::{seealso}
+- {ref}`tour-compose`
+- {ref}`menu-generic` (Dialog, Entry, Global, Scrolling, Searching, Selection, Tagging, Tree)
+- {ref}`howto-key-bindings`
+:::
 

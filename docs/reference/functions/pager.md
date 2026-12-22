@@ -7,12 +7,10 @@ keywords: neomutt, functions, pager, menu, bindings, keys, reading email, messag
 (menu-pager)=
 # Pager Functions
 
-[Pager Dialog](tour-pager)
+The `pager` menu controls the Pager Dialog -- a general-purpose text viewer.
 
-The email reading view that displays a message's contents.
-You can scroll, search within the text, and perform many of the same actions as the index.
-
-OpPager OpIndex OpSidebar OpGeneric
+The Pager inherits functions from the `index`, `sidebar` and `generic` menus.
+This allows you to select the next email, even if the Index isn't visible.
 
 | Function                            | Default Keys                                          | Description                              | Inherited From                      |
 |-------------------------------------|-------------------------------------------------------|------------------------------------------|-------------------------------------|
@@ -29,4 +27,16 @@ OpPager OpIndex OpSidebar OpGeneric
 | `<skip-quoted-text>`                | {kbd}`S`                                              | Scroll past the next quoted block        |                                     |
 | `<toggle-quoted-text>`              | {kbd}`T`                                              | Show/hide quoted text                    |                                     |
 | `<toggle-search-highlighting>`      | {kbd}`<Backslash>`                                    | Show/hide highlighting of search matches |                                     |
+
+**Example**:
+
+```neomuttrc
+bind alias H skip-headers
+```
+
+:::{seealso}
+- {ref}`tour-pager`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging, View)
+- {ref}`howto-key-bindings`
+:::
 

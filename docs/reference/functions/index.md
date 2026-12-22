@@ -745,7 +745,10 @@ Bindings can be changed with [`:bind`](cmd-bind).
 
 ## Deprecated
 
-XXX
+A recent release of NeoMutt renamed and regrouped many functions for consistency.
+If your NeoMutt supports them, it's recommended to use the new names.
+
+All the old function names are still supported for backwards compatibility.
 
 | Function                            | Used By                                                     | Renamed to                                                                                                        |
 |-------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -753,8 +756,8 @@ XXX
 | `<attach-key>`                      | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<attach-pgp-key>`](fn-attach-pgp-key)                                           |
 | `<autocrypt-acct-menu>`             | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<view-autocrypt-accounts>`](fn-view-autocrypt-accounts)                         |
 | `<autocrypt-menu>`                  | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<view-autocrypt-options>`](fn-view-autocrypt-options)                           |
-| `<bottom-page>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-page-bottom>`](fn-select-page-bottom)                                   |
 | `<bottom>`                          | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-last-entry>`](fn-select-last-entry)                                     |
+| `<bottom-page>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-page-bottom>`](fn-select-page-bottom)                                   |
 | `<buffy-cycle>`                     | [{bdg-info}`editor`](menu-editor)                           | {bdg-warning-line}`Renamed to:` [`<complete-mailbox>`](fn-complete-mailbox)                                       |
 | `<buffy-list>`                      | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<show-mailboxes>`](fn-show-mailboxes)                                           |
 | `<catchup>`                         | [{bdg-info}`browser`](menu-browser)                         | {bdg-warning-line}`Renamed to:` [`<nntp-mark-newsgroup-read>`](fn-nntp-mark-newsgroup-read)                       |
@@ -784,6 +787,7 @@ XXX
 | `<display-address>`                 | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<show-sender-address>`](fn-show-sender-address)                                 |
 | `<display-filename>`                | [{bdg-info}`browser`](menu-browser)                         | {bdg-warning-line}`Renamed to:` [`<show-full-path>`](fn-show-full-path)                                           |
 | `<display-toggle-weed>`             | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<display-message-headers>`](fn-display-message-headers)                         |
+| `<edit>`                            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-raw-message>`](fn-edit-raw-message)                                       |
 | `<edit-description>`                | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<edit-content-description>`](fn-edit-content-description)                       |
 | `<edit-encoding>`                   | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<edit-content-transfer-encoding>`](fn-edit-content-transfer-encoding)           |
 | `<edit-fcc>`                        | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<edit-sent-mailbox>`](fn-edit-sent-mailbox)                                     |
@@ -793,7 +797,6 @@ XXX
 | `<edit-or-view-raw-message>`        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-raw-message>`](fn-edit-raw-message)                                       |
 | `<edit-type>`                       | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<edit-content-id>`](fn-edit-content-id)                                         |
 | `<edit-type>`                       | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<edit-content-type>`](fn-edit-content-type)                                     |
-| `<edit>`                            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-raw-message>`](fn-edit-raw-message)                                       |
 | `<end-cond>`                        | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<apply-to-tagged-end>`](fn-apply-to-tagged-end)                                 |
 | `<enter-command>`                   | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<run-command>`](fn-run-command)                                                 |
 | `<enter-mask>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<limit-entries>`](fn-limit-entries)                                             |
@@ -818,35 +821,35 @@ XXX
 | `<ispell>`                          | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<check-spelling>`](fn-check-spelling)                                           |
 | `<jump>`                            | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-entry-by-number>`](fn-select-entry-by-number)                           |
 | `<last-entry>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-last-entry>`](fn-select-last-entry)                                     |
-| `<limit-current-thread>`            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<limit-thread>`](fn-limit-thread)                                               |
 | `<limit>`                           | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<limit-entries>`](fn-limit-entries)                                             |
+| `<limit-current-thread>`            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<limit-thread>`](fn-limit-thread)                                               |
 | `<list-action>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<view-list-actions>`](fn-view-list-actions)                                     |
-| `<mail-key>`                        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<send-pgp-key>`](fn-send-pgp-key)                                               |
 | `<mail>`                            | [{bdg-info}`alias`](menu-alias)                             | {bdg-warning-line}`Renamed to:` [`<compose-message>`](fn-compose-message)                                         |
 | `<mail>`                            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<compose-message>`](fn-compose-message)                                         |
 | `<mail>`                            | [{bdg-info}`query`](menu-query)                             | {bdg-warning-line}`Renamed to:` [`<compose-message>`](fn-compose-message)                                         |
+| `<mail-key>`                        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<send-pgp-key>`](fn-send-pgp-key)                                               |
 | `<mailbox-cycle>`                   | [{bdg-info}`editor`](menu-editor)                           | {bdg-warning-line}`Renamed to:` [`<complete-mailbox>`](fn-complete-mailbox)                                       |
 | `<mailbox-list>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<show-mailboxes>`](fn-show-mailboxes)                                           |
 | `<mark-as-new>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<toggle-new-flag>`](fn-toggle-new-flag)                                         |
 | `<mark-message>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<create-message-hotkey>`](fn-create-message-hotkey)                             |
 | `<middle-page>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-page-middle>`](fn-select-page-middle)                                   |
-| `<modify-labels-then-hide>`         | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags-then-hide>`](fn-edit-tags-then-hide)                                 |
 | `<modify-labels>`                   | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags>`](fn-edit-tags)                                                     |
-| `<modify-tags-then-hide>`           | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags-then-hide>`](fn-edit-tags-then-hide)                                 |
+| `<modify-labels-then-hide>`         | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags-then-hide>`](fn-edit-tags-then-hide)                                 |
 | `<modify-tags>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags>`](fn-edit-tags)                                                     |
+| `<modify-tags-then-hide>`           | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<edit-tags-then-hide>`](fn-edit-tags-then-hide)                                 |
 | `<move-down>`                       | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<move-attachment-down>`](fn-move-attachment-down)                               |
 | `<move-up>`                         | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<move-attachment-up>`](fn-move-attachment-up)                                   |
 | `<new-mime>`                        | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<attach-new-mime>`](fn-attach-new-mime)                                         |
 | `<next-entry>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-next-entry>`](fn-select-next-entry)                                     |
 | `<next-line>`                       | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<scroll-line-down>`](fn-scroll-line-down)                                       |
-| `<next-new-then-unread>`            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-new-or-unread-entry>`](fn-select-next-new-or-unread-entry)         |
 | `<next-new>`                        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-new-entry>`](fn-select-next-new-entry)                             |
+| `<next-new-then-unread>`            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-new-or-unread-entry>`](fn-select-next-new-or-unread-entry)         |
 | `<next-page>`                       | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<scroll-page-down>`](fn-scroll-page-down)                                       |
 | `<next-subthread>`                  | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-next-subtree>`](fn-select-next-subtree)                                 |
 | `<next-thread>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-next-tree>`](fn-select-next-tree)                                       |
 | `<next-undeleted>`                  | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-undeleted-entry>`](fn-select-next-undeleted-entry)                 |
-| `<next-unread-mailbox>`             | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-unread-mailbox>`](fn-select-next-unread-mailbox)                   |
 | `<next-unread>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-unread-entry>`](fn-select-next-unread-entry)                       |
+| `<next-unread-mailbox>`             | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-next-unread-mailbox>`](fn-select-next-unread-mailbox)                   |
 | `<open-all-threads>`                | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<unfold-all-trees>`](fn-unfold-all-trees)                                       |
 | `<open-thread>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<unfold-tree>`](fn-unfold-tree)                                                 |
 | `<parent-message>`                  | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-tree-parent-entry>`](fn-select-tree-parent-entry)                       |
@@ -857,19 +860,19 @@ XXX
 | `<preview-select-last-entry>`       | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<preview-scroll-end>`](fn-preview-scroll-end)                                   |
 | `<previous-entry>`                  | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-previous-entry>`](fn-select-previous-entry)                             |
 | `<previous-line>`                   | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<scroll-line-up>`](fn-scroll-line-up)                                           |
-| `<previous-new-then-unread>`        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-new-or-unread-entry>`](fn-select-previous-new-or-unread-entry) |
 | `<previous-new>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-new-entry>`](fn-select-previous-new-entry)                     |
+| `<previous-new-then-unread>`        | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-new-or-unread-entry>`](fn-select-previous-new-or-unread-entry) |
 | `<previous-page>`                   | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<scroll-page-up>`](fn-scroll-page-up)                                           |
 | `<previous-subthread>`              | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-previous-subtree>`](fn-select-previous-subtree)                         |
 | `<previous-thread>`                 | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-previous-tree>`](fn-select-previous-tree)                               |
 | `<previous-undeleted>`              | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-undeleted-entry>`](fn-select-previous-undeleted-entry)         |
-| `<previous-unread-mailbox>`         | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-unread-mailbox>`](fn-select-previous-unread-mailbox)           |
 | `<previous-unread>`                 | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-unread-entry>`](fn-select-previous-unread-entry)               |
+| `<previous-unread-mailbox>`         | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-unread-mailbox>`](fn-select-previous-unread-mailbox)           |
 | `<print-message>`                   | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<print-entry>`](fn-print-entry)                                                 |
 | `<quasi-delete>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<hide-message>`](fn-hide-message)                                               |
-| `<query-append>`                    | [{bdg-info}`query`](menu-query)                             | {bdg-warning-line}`Renamed to:` [`<append-address-query>`](fn-append-address-query)                               |
 | `<query>`                           | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<view-address-query>`](fn-view-address-query)                                   |
 | `<query>`                           | [{bdg-info}`query`](menu-query)                             | {bdg-warning-line}`Renamed to:` [`<view-address-query>`](fn-view-address-query)                                   |
+| `<query-append>`                    | [{bdg-info}`query`](menu-query)                             | {bdg-warning-line}`Renamed to:` [`<append-address-query>`](fn-append-address-query)                               |
 | `<read-subthread>`                  | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<mark-subthread-read>`](fn-mark-subthread-read)                                 |
 | `<read-thread>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<mark-thread-read>`](fn-mark-thread-read)                                       |
 | `<recall-message>`                  | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<recall-draft-message>`](fn-recall-draft-message)                               |
@@ -877,17 +880,17 @@ XXX
 | `<refresh>`                         | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<redraw-screen>`](fn-redraw-screen)                                             |
 | `<rename-attachment>`               | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<edit-attachment-name>`](fn-edit-attachment-name)                               |
 | `<rename-file>`                     | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<rename-file-on-disk>`](fn-rename-file-on-disk)                                 |
+| `<reply>`                           | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<reply-to-sender>`](fn-reply-to-sender)                                         |
 | `<reply-all>`                       | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<reply-to-all>`](fn-reply-to-all)                                               |
 | `<reply-group-chat>`                | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<reply-to-group-chat>`](fn-reply-to-group-chat)                                 |
 | `<reply-sender>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<reply-to-sender>`](fn-reply-to-sender)                                         |
-| `<reply>`                           | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<reply-to-sender>`](fn-reply-to-sender)                                         |
 | `<root-message>`                    | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-tree-root-entry>`](fn-select-tree-root-entry)                           |
 | `<save-entry>`                      | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<save-attachment>`](fn-save-attachment)                                         |
 | `<save-message>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<move-message>`](fn-move-message)                                               |
+| `<search>`                          | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<search-forward>`](fn-search-forward)                                           |
 | `<search-opposite>`                 | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<search-previous>`](fn-search-previous)                                         |
 | `<search-reverse>`                  | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<search-backward>`](fn-search-backward)                                         |
 | `<search-toggle>`                   | [{bdg-info}`pager`](menu-pager)                             | {bdg-warning-line}`Renamed to:` [`<toggle-search-highlighting>`](fn-toggle-search-highlighting)                   |
-| `<search>`                          | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<search-forward>`](fn-search-forward)                                           |
 | `<select-entry>`                    | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<activate-entry>`](fn-activate-entry)                                           |
 | `<select-new>`                      | [{bdg-info}`browser`](menu-browser)                         | {bdg-warning-line}`Renamed to:` [`<enter-new-filename>`](fn-enter-new-filename)                                   |
 | `<select-previous-unread>`          | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<select-previous-unread-entry>`](fn-select-previous-unread-entry)               |
@@ -895,26 +898,26 @@ XXX
 | `<show-log-messages>`               | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<display-log>`](fn-display-log)                                                 |
 | `<sidebar-first>`                   | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-first-entry>`](fn-sidebar-select-first-entry)                   |
 | `<sidebar-last>`                    | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-last-entry>`](fn-sidebar-select-last-entry)                     |
-| `<sidebar-next-new>`                | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-next-new-entry>`](fn-sidebar-select-next-new-entry)             |
 | `<sidebar-next>`                    | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-next-entry>`](fn-sidebar-select-next-entry)                     |
+| `<sidebar-next-new>`                | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-next-new-entry>`](fn-sidebar-select-next-new-entry)             |
 | `<sidebar-open>`                    | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-activate-entry>`](fn-sidebar-activate-entry)                           |
 | `<sidebar-page-down>`               | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-scroll-page-down>`](fn-sidebar-scroll-page-down)                       |
 | `<sidebar-page-up>`                 | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-scroll-page-up>`](fn-sidebar-scroll-page-up)                           |
-| `<sidebar-prev-new>`                | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-previous-new-entry>`](fn-sidebar-select-previous-new-entry)     |
 | `<sidebar-prev>`                    | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-previous-entry>`](fn-sidebar-select-previous-entry)             |
+| `<sidebar-prev-new>`                | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-select-previous-new-entry>`](fn-sidebar-select-previous-new-entry)     |
 | `<sidebar-start-search>`            | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-search>`](fn-sidebar-search)                                           |
 | `<sidebar-toggle-virtual>`          | [{bdg-info}`sidebar`](menu-sidebar)                         | {bdg-warning-line}`Renamed to:` [`<sidebar-toggle-virtual>`](fn-sidebar-toggle-virtual)                           |
 | `<skip-quoted>`                     | [{bdg-info}`pager`](menu-pager)                             | {bdg-warning-line}`Renamed to:` [`<skip-quoted-text>`](fn-skip-quoted-text)                                       |
 | `<smime-menu>`                      | [{bdg-info}`compose`](menu-compose)                         | {bdg-warning-line}`Renamed to:` [`<view-smime-options>`](fn-view-smime-options)                                   |
-| `<sort-alias-reverse>`              | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries-reverse>`](fn-sort-entries-reverse)                               |
+| `<sort>`                            | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries>`](fn-sort-entries)                                               |
 | `<sort-alias>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries>`](fn-sort-entries)                                               |
+| `<sort-alias-reverse>`              | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries-reverse>`](fn-sort-entries-reverse)                               |
 | `<sort-mailbox>`                    | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries>`](fn-sort-entries)                                               |
 | `<sort-reverse>`                    | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries-reverse>`](fn-sort-entries-reverse)                               |
-| `<sort>`                            | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<sort-entries>`](fn-sort-entries)                                               |
 | `<tag-entry>`                       | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<toggle-tag>`](fn-toggle-tag)                                                   |
 | `<tag-message>`                     | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<toggle-tag>`](fn-toggle-tag)                                                   |
-| `<tag-prefix-cond>`                 | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<apply-to-tagged-begin>`](fn-apply-to-tagged-begin)                             |
 | `<tag-prefix>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<apply-to-tagged>`](fn-apply-to-tagged)                                         |
+| `<tag-prefix-cond>`                 | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<apply-to-tagged-begin>`](fn-apply-to-tagged-begin)                             |
 | `<tag-subthread>`                   | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<toggle-tag-subtree>`](fn-toggle-tag-subtree)                                   |
 | `<tag-thread>`                      | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<toggle-tag-tree>`](fn-toggle-tag-tree)                                         |
 | `<toggle-active>`                   | [{bdg-info}`autocrypt`](menu-autocrypt)                     | {bdg-warning-line}`Renamed to:` [`<toggle-enabled>`](fn-toggle-enabled)                                           |
@@ -924,16 +927,16 @@ XXX
 | `<toggle-quoted>`                   | [{bdg-info}`pager`](menu-pager)                             | {bdg-warning-line}`Renamed to:` [`<toggle-quoted-text>`](fn-toggle-quoted-text)                                   |
 | `<toggle-read>`                     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<toggle-read-messages>`](fn-toggle-read-messages)                               |
 | `<toggle-write>`                    | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<toggle-mailbox-readonly>`](fn-toggle-mailbox-readonly)                         |
-| `<top-page>`                        | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-page-top>`](fn-select-page-top)                                         |
 | `<top>`                             | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-first-entry>`](fn-select-first-entry)                                   |
+| `<top-page>`                        | [{bdg-info}`generic`](menu-generic)                         | {bdg-warning-line}`Renamed to:` [`<select-page-top>`](fn-select-page-top)                                         |
 | `<uncatchup>`                       | [{bdg-info}`browser`](menu-browser)                         | {bdg-warning-line}`Renamed to:` [`<nntp-mark-newsgroup-unread>`](fn-nntp-mark-newsgroup-unread)                   |
 | `<undelete-entry>`                  | [{bdg-info}`alias`](menu-alias)                             | {bdg-warning-line}`Renamed to:` [`<undelete-alias>`](fn-undelete-alias)                                           |
 | `<undelete-entry>`                  | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<undelete-attachment>`](fn-undelete-attachment)                                 |
 | `<undelete-entry>`                  | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<undelete-message>`](fn-undelete-message)                                       |
 | `<ungroup-attachment>`              | [{bdg-info}`attach`](menu-attach)                           | {bdg-warning-line}`Renamed to:` [`<ungroup-attachments>`](fn-ungroup-attachments)                                 |
 | `<verify-key>`                      | [{bdg-info}`pgp`](menu-pgp) [{bdg-info}`smime`](menu-smime) | {bdg-warning-line}`Renamed to:` [`<display-details>`](fn-display-details)                                         |
-| `<vfolder-from-query-readonly>`     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-create-from-query-readonly>`](fn-vfolder-create-from-query-readonly)   |
 | `<vfolder-from-query>`              | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-create-from-query>`](fn-vfolder-create-from-query)                     |
+| `<vfolder-from-query-readonly>`     | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-create-from-query-readonly>`](fn-vfolder-create-from-query-readonly)   |
 | `<vfolder-window-backward>`         | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-shift-window-back>`](fn-vfolder-shift-window-back)                     |
 | `<vfolder-window-forward>`          | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-shift-window-forward>`](fn-vfolder-shift-window-forward)               |
 | `<vfolder-window-reset>`            | [{bdg-info}`index`](menu-index)                             | {bdg-warning-line}`Renamed to:` [`<vfolder-reset-window>`](fn-vfolder-reset-window)                               |

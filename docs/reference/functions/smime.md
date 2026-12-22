@@ -7,13 +7,22 @@ keywords: neomutt, functions, smime, s/mime, menu, bindings, keys, encryption, c
 (menu-smime)=
 # S/MIME Functions
 
-Select an S/MIME certificate when encrypting or signing an email.
-You can verify certificate details before choosing which one to use.
-
-OpSmime OpGeneric
+The `smime` menu controls the [SMIME Certificate Selection Dialog](tour-smime).
 
 | Function            | Default Keys | Description                              |
 |---------------------|--------------|------------------------------------------|
 | `<display-details>` | {kbd}`c`     | Display key/certificate info             |
 | `<show-identity>`   | {kbd}`%`     | Show the identity of the key/certificate |
+
+**Example**:
+
+```neomuttrc
+bind smime c display-details
+```
+
+:::{seealso}
+- {ref}`tour-smime`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging)
+- {ref}`howto-key-bindings`
+:::
 

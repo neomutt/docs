@@ -7,9 +7,8 @@ keywords: neomutt, functions, fuzzy, XXX
 (menu-fuzzy)=
 # Fuzzy Functions
 
-XXX
-
-OpFuzzy
+The `fuzzy` menu controls the display of the Fuzzy Search.
+It's combined with the `editor` menu.
 
 | Function                  | Default Keys      | Description               |
 |---------------------------|-------------------|---------------------------|
@@ -19,4 +18,15 @@ OpFuzzy
 | `<select-last-entry>`     | {kbd}`<End>`      | Select the last entry     |
 | `<select-next-entry>`     | {kbd}`<Down>`     | Select the next entry     |
 | `<select-previous-entry>` | {kbd}`<Up>`       | Select the previous entry |
+
+**Example**:
+
+```neomuttrc
+bind fuzzy <Home> select-first-entry
+```
+
+:::{seealso}
+- {ref}`menu-editor`
+- {ref}`howto-key-bindings`
+:::
 

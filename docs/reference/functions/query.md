@@ -7,7 +7,7 @@ keywords: neomutt, functions, query, menu, bindings, keys, address book, externa
 (menu-query)=
 # Query Functions
 
-[Query Dialog](tour-query)
+The `query` menu controls the [Query Dialog](tour-query) (External Address Book).
 
 Display results from an external address-book query.
 You can search for contacts, create aliases from the results, and compose messages to selected addresses.
@@ -24,4 +24,16 @@ You can search for contacts, create aliases from the results, and compose messag
 | `<toggle-tag>`           | {kbd}`<Space>` | Tag/untag the selected entry                                 | [{bdg-info}`generic`](menu-generic) |
 | `<untag-pattern>`        | {kbd}`Ctrl-T`  | Untag entries matching a pattern                             | [{bdg-info}`generic`](menu-generic) |
 | `<view-address-query>`   | {kbd}`Q`       | Replace the contacts with a new external address book lookup |                                     |
+
+**Example**:
+
+```neomuttrc
+bind query l limit-entries
+```
+
+:::{seealso}
+- {ref}`tour-query`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging, View)
+- {ref}`howto-key-bindings`
+:::
 

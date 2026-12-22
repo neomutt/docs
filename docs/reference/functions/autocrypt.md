@@ -7,12 +7,12 @@ keywords: neomutt, functions, autocrypt, menu, bindings, keys, encryption, autom
 (menu-autocrypt)=
 # Autocrypt Functions
 
-Manage your Autocrypt encryption accounts.
-You can create, delete, toggle, and set preferences for automatic email encryption keys.
+The `autocrypt` menu controls the [Autocrypt Dialog](tour-autocrypt) where you can manage your encryption accounts.
 
-[Autocrypt Dialog](tour-autocrypt)
-
-Requires `autocrypt`
+:::{note}
+Requires `autocrypt` support.<br>
+Look for `+autocrypt` in the output of `neomutt -v`
+:::
 
 | Function                  | Default Keys | Description                                                 |
 |---------------------------|--------------|-------------------------------------------------------------|
@@ -20,4 +20,16 @@ Requires `autocrypt`
 | `<delete-account>`        | {kbd}`D`     | Delete the current account                                  |
 | `<toggle-enabled>`        | {kbd}`a`     | Enable/disable the selected account                         |
 | `<toggle-prefer-encrypt>` | {kbd}`p`     | Toggle the prefer-encrypt attribute of the selected account |
+
+**Example**:
+
+```neomuttrc
+bind autocrypt c create-account
+```
+
+:::{seealso}
+- {ref}`tour-autocrypt`
+- {ref}`menu-generic` (Dialog, Global, Scrolling, Searching, Selection, Tagging)
+- {ref}`howto-key-bindings`
+:::
 
